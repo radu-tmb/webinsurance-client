@@ -1,0 +1,3 @@
+{
+  "installCommand": "printf '@e30alex:registry=https://npm.pkg.github.com\\n//npm.pkg.github.com/:_authToken=%s\\nalways-auth=true\\n' \"$NPM_TOKEN\" > .npmrc && yarn install"
+}

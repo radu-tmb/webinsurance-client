@@ -1,0 +1,95 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    './pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx,mdx}',
+    './app/**/*.{js,ts,jsx,tsx,mdx}',
+    './node_modules/@e30alex/insuretech-insurance-forms-antd/src/**/*.{js,ts,jsx,tsx}',
+  ],
+  safelist: [
+    {
+      pattern:
+        /(from|to|via)-(slate|gray|zinc|neutral|stone|red|orange|amber|yellow|lime|green|emerald|teal|cyan|sky|blue|indigo|violet|purple|fuchsia|pink|rose)-(50|100|200|300|400|500|600|700|800|900)(\/(5|10|20|30|40|50|60|70|80|90))?/,
+    },
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          DEFAULT: '#002b5c',
+          light: '#1f3c88',
+          dark: '#001a3a',
+          50: '#f0f4f8',
+          100: '#d9e2ec',
+          200: '#bcccdc',
+          300: '#9fb3c8',
+          400: '#829ab1',
+          500: '#627d98',
+          600: '#486581',
+          700: '#334e68',
+          800: '#2d3748',
+          900: '#1a202c',
+        },
+        secondary: {
+          DEFAULT: '#333333',
+          light: '#4a4a4a',
+          dark: '#1a1a1a',
+          50: '#f7f7f7',
+          100: '#e1e1e1',
+          200: '#cfcfcf',
+          300: '#b1b1b1',
+          400: '#9e9e9e',
+          500: '#757575',
+          600: '#616161',
+          700: '#424242',
+          800: '#212121',
+          900: '#000000',
+        },
+        accent: {
+          DEFAULT: '#F1840D',
+          light: '#ff9a1f',
+          dark: '#d67300',
+          50: '#fff7ed',
+          100: '#ffedd5',
+          200: '#fed7aa',
+          300: '#fdba74',
+          400: '#fb923c',
+          500: '#F1840D',
+          600: '#ea580c',
+          700: '#c2410c',
+          800: '#9a3412',
+          900: '#7c2d12',
+        },
+        logo: {
+          DEFAULT: '#F1840D',
+          light: '#ff9a1f',
+          dark: '#d67300',
+          50: '#fff7ed',
+          100: '#ffedd5',
+          200: '#fed7aa',
+          300: '#fdba74',
+          400: '#fb923c',
+          500: '#F1840D',
+          600: '#ea580c',
+          700: '#c2410c',
+          800: '#9a3412',
+          900: '#7c2d12',
+        },
+        neutral: {
+          DEFAULT: '#f8f9fa',
+          dark: '#343a40',
+        },
+      },
+      animation: {
+        slideInLeft: 'slideInLeft 0.3s ease-out',
+      },
+      keyframes: {
+        slideInLeft: {
+          '0%': { transform: 'translateX(-100%)' },
+          '100%': { transform: 'translateX(0)' },
+        },
+      },
+    },
+  },
+  plugins: [],
+};

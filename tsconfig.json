@@ -1,0 +1,52 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./*"
+      ],
+      "@e30alex/insuretech-insurance-core-client": [
+        "./node_modules/@e30alex/insuretech-insurance-core-client/src/index.ts"
+      ],
+      "@e30alex/insuretech-insurance-core-client/*": [
+        "./node_modules/@e30alex/insuretech-insurance-core-client/src/*"
+      ],
+      "@e30alex/insuretech-insurance-forms-antd": [
+        "./node_modules/@e30alex/insuretech-insurance-forms-antd/src/index.ts"
+      ],
+      "@e30alex/insuretech-insurance-forms-antd/*": [
+        "./node_modules/@e30alex/insuretech-insurance-forms-antd/src/*"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

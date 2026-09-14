@@ -1,0 +1,201 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    Segoe UI,
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    Fira Sans,
+    Droid Sans,
+    Helvetica Neue,
+    sans-serif;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Mobile-specific styles for bottom navigation */
+@supports (padding: max(0px)) {
+  .bottom-nav-safe {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+}
+
+/* Prevent body scroll when mobile menu is open */
+body.mobile-menu-open {
+  overflow: hidden;
+}
+
+/* Smooth transitions for mobile navigation */
+@media (max-width: 1023px) {
+  .mobile-nav-transition {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+/* Touch-friendly tap targets */
+@media (max-width: 1023px) {
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Prevent mobile zoom on input fields */
+input[type='text'],
+input[type='email'],
+input[type='tel'],
+input[type='number'],
+input[type='password'],
+input[type='search'],
+textarea,
+select {
+  font-size: 16px !important;
+}
+
+@media (max-width: 768px) {
+  input[type='text'],
+  input[type='email'],
+  input[type='tel'],
+  input[type='number'],
+  input[type='password'],
+  input[type='search'],
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+
+/* Toast notification styles */
+.toast-container {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 9999;
+  max-width: 24rem;
+  width: calc(100vw - 2rem);
+}
+
+@media (max-width: 640px) {
+  .toast-container {
+    bottom: 5rem; /* Above bottom navigation */
+    right: 0.5rem;
+    left: 0.5rem;
+    width: calc(100vw - 1rem);
+  }
+}
+
+/* Toast animation keyframes */
+@keyframes toastSlideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes toastSlideOut {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+.toast-enter {
+  animation: toastSlideIn 0.3s ease-out;
+}
+
+.toast-exit {
+  animation: toastSlideOut 0.3s ease-in;
+}
+
+.ant-picker-status-success,
+.ant-select-status-success .ant-select-selector,
+.ant-input-status-success,
+.ant-input-number-status-success {
+  background-color: #f0fdf4 !important;
+  border-color: #bbf7d0 !important;
+}
+
+.styled-modal .ant-modal-content {
+  padding: 0 !important;
+}
+
+.styled-modal .ant-modal-header {
+  padding: 20px 24px !important;
+  background-image: linear-gradient(
+    to right,
+    rgb(239, 246, 255),
+    rgb(238, 242, 255)
+  ) !important;
+}
+
+.styled-modal .ant-modal-body {
+  overflow: auto;
+  max-height: 500px;
+  padding: 20px 24px !important;
+}
+
+.styled-modal .ant-modal-body .address-buttons {
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  padding: 20px;
+  background-color: rgb(249, 250, 251);
+  border-radius: 0 0 8px 8px;
+}
+
+.styled-modal .ant-modal-footer {
+  height: 70px;
+}
+
+@media screen and (max-width: 767px) {
+  .styled-modal .ant-modal-footer {
+    height: 130px;
+  }
+}
