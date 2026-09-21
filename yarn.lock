@@ -289,17 +289,17 @@
     "@babel/helper-string-parser" "^7.27.1"
     "@babel/helper-validator-identifier" "^7.27.1"
 
-"@e30alex/insuretech-insurance-core-client@1.0.4":
-  version "1.0.4"
-  resolved "https://npm.pkg.github.com/download/@e30alex/insuretech-insurance-core-client/1.0.4/1b754f472804c7f8771ce74fcc8902ee7e5005dd#1b754f472804c7f8771ce74fcc8902ee7e5005dd"
-  integrity sha512-8ihy2yvH8aFOCkegeYVP7ByvUHHjNylMrdD8tJaeKsra8IV7voDc2qFWhxvo5p9gs4hrFns/4lQIpXIMivsRqg==
+"@e30alex/insuretech-insurance-core-client@1.0.6":
+  version "1.0.6"
+  resolved "https://npm.pkg.github.com/download/@e30alex/insuretech-insurance-core-client/1.0.6/66f1b91eba67f36e987896fec152c6190f1e68db#66f1b91eba67f36e987896fec152c6190f1e68db"
+  integrity sha512-N7KtZ7XUCSUT+C+I8uoMR6oEGnZRp+vkKOea969a3hNkAwg2lJ3V1YnPR0j6pMV8KE5nGcNJmMqCu4fTaxrKJw==
 
-"@e30alex/insuretech-insurance-forms-antd@1.0.4":
-  version "1.0.4"
-  resolved "https://npm.pkg.github.com/download/@e30alex/insuretech-insurance-forms-antd/1.0.4/0f11a6bb12716bf4d76999094aad47de7a089191#0f11a6bb12716bf4d76999094aad47de7a089191"
-  integrity sha512-doEuON6VNtQenrhbulE0UlE3eYGwbW2b/4POFSiAOz0U6VtqIgUt7fsveLdRN/F7qGs37ZPKtacZ4JhO1M2q9A==
+"@e30alex/insuretech-insurance-forms-antd@1.0.6":
+  version "1.0.6"
+  resolved "https://npm.pkg.github.com/download/@e30alex/insuretech-insurance-forms-antd/1.0.6/5f3998db2c5c381cf2f33d32f307305887fd4390#5f3998db2c5c381cf2f33d32f307305887fd4390"
+  integrity sha512-CX4A8RkjIs6r4YBrxCUQAiCBdB4zMH+Ki/TsPs5wK4EP5VgNNtKuEerPR7c1c4KPpcnDwZqEIsaKg+37LthBsg==
   dependencies:
-    "@e30alex/insuretech-insurance-core-client" "1.0.4"
+    "@e30alex/insuretech-insurance-core-client" "1.0.6"
 
 "@emnapi/core@^1.4.3":
   version "1.5.0"
