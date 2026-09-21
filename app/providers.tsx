@@ -28,8 +28,13 @@ const Providers: React.FC<ProvidersProps> = ({ children }) => {
             <ConfigProvider
               theme={{
                 token: {
-                  colorPrimary: '#2563eb',
-                  colorInfo: '#2563eb',
+                  colorPrimary: '#1b365d',
+                  colorInfo: '#2b548a',
+                  colorLink: '#2c6b9e',
+                  colorText: '#1e293b',
+                  colorTextHeading: '#1e293b',
+                  colorBgLayout: '#f8f9fa',
+                  colorWarning: '#c5a059',
                 },
               }}
               input={{

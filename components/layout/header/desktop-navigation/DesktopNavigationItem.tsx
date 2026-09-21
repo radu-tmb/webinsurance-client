@@ -71,7 +71,7 @@ const DesktopNavigationItem: React.FC<DesktopNavigationItemProps> = ({
             <div className="absolute top-full left-0 mt-2 w-80 bg-white rounded-xl shadow-xl border border-gray-100 py-2 z-50">
               <div className="px-4 py-3 border-b border-gray-100">
                 <div className="flex items-center space-x-3">
-                  <div className="w-10 h-10 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-xl flex items-center justify-center">
+                  <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center">
                     <ShieldCheckIcon className="w-5 h-5 text-white" />
                   </div>
                   <div>
@@ -96,7 +96,7 @@ const DesktopNavigationItem: React.FC<DesktopNavigationItemProps> = ({
                       onClick={() => setDropdownOpen(false)}
                     >
                       <div className="flex items-center">
-                        <div className="w-8 h-8 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center mr-3">
+                        <div className="w-8 h-8 bg-primary-light rounded-lg flex items-center justify-center mr-3">
                           <InsuranceIcon className="w-4 h-4 text-white" />
                         </div>
                         <div>

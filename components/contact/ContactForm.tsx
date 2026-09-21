@@ -1,5 +1,6 @@
 'use client';
 
+import type { ContactRequestDto } from '@e30alex/insuretech-insurance-core-client/types/api/modules/contact/dto/contact-request.dto';
 import {
   CheckCircleIcon,
   ExclamationTriangleIcon,
@@ -9,7 +10,6 @@ import { Button, Form, Input } from 'antd';
 import React, { useState } from 'react';
 
 import useContact from '@/hooks/useContact';
-import type { ContactRequestDto } from '@e30alex/insuretech-insurance-core-client/types/api/modules/contact/dto/contact-request.dto';
 
 const ContactForm: React.FC = () => {
   const [success, setSuccess] = useState(false);
@@ -36,7 +36,7 @@ const ContactForm: React.FC = () => {
     <div className="bg-white rounded-xl sm:rounded-2xl shadow-lg border border-gray-100 p-4 sm:p-6 lg:p-8">
       <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-6 flex items-center">
         <PaperAirplaneIcon className="w-5 h-5 sm:w-6 sm:h-6 mr-2 text-blue-600" />
-        Trimite un mesaj
+        Mesajul tau
       </h2>
 
       {sentMessage && success ? (

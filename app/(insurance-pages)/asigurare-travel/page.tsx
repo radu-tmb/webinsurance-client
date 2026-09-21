@@ -29,8 +29,8 @@ export default function TravelInsurancePage() {
         icon={GlobeAltIcon}
         title="Asigurare Travel online"
         description="Protejează-te în timpul călătoriilor cu asigurări de călătorie complete și accesibile. Acoperire medicală, anulare călătorie și bagaje."
-        baseColor="purple"
-        accentColor="violet"
+        baseColor="blue"
+        accentColor="indigo"
       />
 
       <section className="py-8 px-4 sm:px-6 lg:px-8">

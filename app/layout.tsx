@@ -1,4 +1,3 @@
-import '@/lib/insurance';
 import Providers from './providers';
 import '@ant-design/v5-patch-for-react-19';
 import type { Metadata } from 'next';
@@ -6,6 +5,7 @@ import { Geist, Geist_Mono } from 'next/font/google';
 import Head from 'next/head';
 
 import Wrapper from '@/components/layout/Wrapper';
+import '@/lib/insurance';
 import '@/styles/globals.css';
 
 const geistSans = Geist({
@@ -19,17 +19,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Asig 24 - Asigurări online',
+  title: 'WebInsurance - Asigurări online',
   description:
     'Asigurări online - Asigurări RCA, CASCO, locuință, viață, travel și multe altele. Prețuri competitive și servicii profesionale.',
   keywords:
     'asigurări, RCA, CASCO, locuință, viață, travel, business, online, România',
   openGraph: {
-    title: 'Asig 24 - Asigurări online',
+    title: 'WebInsurance - Asigurări online',
     description:
       'Asigurări online - Asigurări RCA, CASCO, locuință, viață, travel și multe altele. Prețuri competitive și servicii profesionale.',
     type: 'website',
-    url: 'https://asig24.ro',
+    url: 'https://webinsurance.ro',
   },
 };
 
@@ -42,7 +42,7 @@ export default function RootLayout({
     <>
       <Head>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="canonical" href="https://asig24.ro" />
+        <link rel="canonical" href="https://webinsurance.ro" />
         <link rel="icon" href="./favicon.ico" />
       </Head>
 

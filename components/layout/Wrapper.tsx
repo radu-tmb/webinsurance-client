@@ -9,7 +9,7 @@ const Wrapper: React.FC<WrapperProps> = ({ children }) => {
   return (
     <>
       <Header />
-      <div className="bg-gradient-to-br from-blue-50 via-white to-indigo-50 pt-28 lg:pt-32 relative 111">
+      <div className="bg-neutral pt-28 lg:pt-32 relative">
         {children}
       </div>
       <Footer />

@@ -32,12 +32,12 @@ const InfoBanner: React.FC = () => {
   }
 
   return (
-    <div className="relative bg-gradient-to-r from-blue-50 via-indigo-50 to-purple-50 border border-blue-200 rounded-2xl shadow-lg overflow-hidden">
+    <div className="relative bg-primary-50 border border-primary-200 rounded-2xl shadow-lg overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-30">
-        <div className="absolute top-0 right-0 w-32 h-32 bg-blue-200 rounded-full -translate-y-16 translate-x-16"></div>
-        <div className="absolute bottom-0 left-0 w-24 h-24 bg-indigo-200 rounded-full translate-y-12 -translate-x-12"></div>
-        <div className="absolute top-1/2 left-1/2 w-20 h-20 bg-purple-200 rounded-full -translate-x-10 -translate-y-10"></div>
+        <div className="absolute top-0 right-0 w-32 h-32 bg-primary-200 rounded-full -translate-y-16 translate-x-16"></div>
+        <div className="absolute bottom-0 left-0 w-24 h-24 bg-accent/30 rounded-full translate-y-12 -translate-x-12"></div>
+        <div className="absolute top-1/2 left-1/2 w-20 h-20 bg-primary-200 rounded-full -translate-x-10 -translate-y-10"></div>
       </div>
 
       {/* Close Button */}
@@ -54,11 +54,11 @@ const InfoBanner: React.FC = () => {
           {/* Left Side - Icon and Title */}
           <div className="flex-shrink-0">
             <div className="relative">
-              <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl flex items-center justify-center shadow-lg">
+              <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg">
                 <SparklesIcon className="h-8 w-8 text-white" />
               </div>
-              <div className="absolute -top-2 -right-2 w-6 h-6 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center">
-                <span className="text-xs font-bold text-white">!</span>
+              <div className="absolute -top-2 -right-2 w-6 h-6 bg-accent rounded-full flex items-center justify-center">
+                <span className="text-xs font-bold text-primary">!</span>
               </div>
             </div>
           </div>
@@ -106,8 +106,8 @@ const InfoBanner: React.FC = () => {
               </div>
 
               <div className="flex items-start gap-3 p-3 bg-white/60 rounded-xl border border-blue-100">
-                <div className="flex-shrink-0 w-8 h-8 bg-purple-100 rounded-lg flex items-center justify-center">
-                  <ClockIcon className="h-5 w-5 text-purple-600" />
+                <div className="flex-shrink-0 w-8 h-8 bg-accent/20 rounded-lg flex items-center justify-center">
+                  <ClockIcon className="h-5 w-5 text-accent-dark" />
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-900 text-sm">
@@ -120,8 +120,8 @@ const InfoBanner: React.FC = () => {
               </div>
 
               <div className="flex items-start gap-3 p-3 bg-white/60 rounded-xl border border-blue-100">
-                <div className="flex-shrink-0 w-8 h-8 bg-orange-100 rounded-lg flex items-center justify-center">
-                  <UserPlusIcon className="h-5 w-5 text-orange-600" />
+                <div className="flex-shrink-0 w-8 h-8 bg-primary-100 rounded-lg flex items-center justify-center">
+                  <UserPlusIcon className="h-5 w-5 text-primary" />
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-900 text-sm">
@@ -138,7 +138,7 @@ const InfoBanner: React.FC = () => {
             <div className="flex flex-col sm:flex-row gap-3">
               <button
                 onClick={() => (window.location.href = '/register')}
-                className="flex-1 sm:flex-none bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 shadow-lg hover:shadow-xl flex items-center justify-center gap-2"
+                className="flex-1 sm:flex-none bg-accent hover:bg-accent-light text-primary font-semibold py-3 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 shadow-lg hover:shadow-xl flex items-center justify-center gap-2"
               >
                 <UserPlusIcon className="h-5 w-5" />
                 Creează cont gratuit

@@ -1,5 +1,4 @@
 import {
-  BuildingOfficeIcon,
   DocumentTextIcon,
   EnvelopeIcon,
   GlobeAltIcon,
@@ -52,6 +51,12 @@ export const mainNavigation: NavigationItem[] = [
     ],
   },
   {
+    name: 'Soluții Auto WEBCAR.eu',
+    href: '/solutii-webcar',
+    icon: TruckIcon,
+    description: 'Soluții Auto WEBCAR.eu',
+  },
+  {
     name: 'Contact',
     href: '/contact',
     icon: PhoneIcon,
@@ -61,22 +66,24 @@ export const mainNavigation: NavigationItem[] = [
 
 export const authItems: NavigationItem[] = [
   {
-    name: 'Am deja cont',
+    name: 'Intră în cont',
     href: '/login',
     icon: UserIcon,
-    iconContainerClassName: 'bg-gradient-to-r from-green-500 to-emerald-600',
+    iconContainerClassName: 'bg-primary',
     iconClassName: 'text-white',
     description: 'Conectează-te la contul existent',
   },
   {
-    name: 'Nu am cont',
+    name: 'Creează cont',
     href: '/register',
     icon: ShieldCheckIcon,
-    iconContainerClassName: 'bg-gradient-to-r from-blue-500 to-indigo-600',
-    iconClassName: 'text-white',
+    iconContainerClassName: 'bg-accent',
+    iconClassName: 'text-primary',
     description: 'Creează un cont nou și cere ofertă',
   },
 ];
+
+export const WEBCAR_SITE_URL = 'https://www.webcar.eu/ro-ro';
 
 export const userItems: NavigationItem[] = [
   {

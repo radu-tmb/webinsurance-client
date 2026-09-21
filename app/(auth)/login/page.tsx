@@ -8,7 +8,7 @@ import { LoginForm } from '@e30alex/insuretech-insurance-forms-antd';
 
 export default function LoginPage() {
   return (
-    <div className="lg:min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50 pt-16 pb-16 flex items-center justify-center relative">
+    <div className="lg:min-h-screen bg-neutral pt-16 pb-16 flex items-center justify-center relative">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div
@@ -26,7 +26,7 @@ export default function LoginPage() {
           <div className="hidden lg:block">
             <div className="max-w-lg">
               <div className="mb-8">
-                <div className="w-20 h-20 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-3xl flex items-center justify-center mb-6">
+                <div className="w-20 h-20 bg-primary rounded-3xl flex items-center justify-center mb-6">
                   <UserIcon className="w-10 h-10 text-white" />
                 </div>
                 <h1 className="text-4xl font-bold text-gray-900 mb-4">
@@ -55,8 +55,8 @@ export default function LoginPage() {
                 </div>
 
                 <div className="flex items-center space-x-4">
-                  <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center">
-                    <UserIcon className="w-6 h-6 text-green-600" />
+                  <div className="w-12 h-12 bg-accent/20 rounded-xl flex items-center justify-center">
+                    <UserIcon className="w-6 h-6 text-accent-dark" />
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900">
@@ -69,8 +69,8 @@ export default function LoginPage() {
                 </div>
 
                 <div className="flex items-center space-x-4">
-                  <div className="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center">
-                    <EnvelopeIcon className="w-6 h-6 text-purple-600" />
+                  <div className="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center">
+                    <EnvelopeIcon className="w-6 h-6 text-primary" />
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900">

@@ -8,7 +8,7 @@ import { ResetForm } from '@e30alex/insuretech-insurance-forms-antd';
 
 export default function ResetPasswordPage() {
   return (
-    <div className="lg:min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50 pt-16 pb-16 flex items-center justify-center relative">
+    <div className="lg:min-h-screen bg-neutral pt-16 pb-16 flex items-center justify-center relative">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div
@@ -26,7 +26,7 @@ export default function ResetPasswordPage() {
           <div className="hidden lg:block">
             <div className="max-w-lg">
               <div className="mb-8">
-                <div className="w-20 h-20 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-3xl flex items-center justify-center mb-6">
+                <div className="w-20 h-20 bg-primary rounded-3xl flex items-center justify-center mb-6">
                   <ShieldCheckIcon className="w-10 h-10 text-white" />
                 </div>
                 <h1 className="text-4xl font-bold text-gray-900 mb-4">

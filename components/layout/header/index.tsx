@@ -4,6 +4,12 @@ import TopBar from './TopBar';
 import DesktopNavigation from './desktop-navigation';
 import MobileNavigation from './mobile-navigation';
 import {
+  useAuth,
+  useLogout,
+  useMe,
+  useProfileCompletion,
+} from '@e30alex/insuretech-insurance-core-client';
+import {
   ArrowRightIcon,
   ChevronDownIcon,
   DocumentTextIcon,
@@ -18,13 +24,6 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
-
-import {
-  useAuth,
-  useLogout,
-  useMe,
-  useProfileCompletion,
-} from '@e30alex/insuretech-insurance-core-client';
 
 const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -96,23 +95,16 @@ const Header = () => {
             {/* Logo */}
             <div className="flex items-center">
               <Link href="/" className="flex items-center space-x-3 group">
-                <div className="relative">
+                <div>
                   <Image
-                    src="/images/logo.jpg"
-                    alt="Asig24 Logo"
-                    className="w-10 h-10 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 object-cover"
-                    width={56}
-                    height={56}
-                    loading="eager"
+                    src="/images/logo.svg"
+                    alt="Webinsurance Logo"
+                    width={543}
+                    height={96}
+                    className="w-48 h-auto lg:w-72"
+                    unoptimized
+                    priority
                   />
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-xl lg:text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-                    Asig24
-                  </span>
-                  <span className="text-xs text-gray-500 hidden sm:block">
-                    Protecție completă pentru viitorul tău
-                  </span>
                 </div>
               </Link>
             </div>
@@ -125,9 +117,9 @@ const Header = () => {
               <div className="relative">
                 <button
                   onClick={() => setUserDropdownOpen(!userDropdownOpen)}
-                  className="flex items-center space-x-2 px-4 py-2 rounded-lg text-sm font-medium text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-all duration-200 border border-gray-200 hover:border-blue-300"
+                  className="flex items-center space-x-2 px-4 py-2 rounded-lg text-sm font-medium text-gray-700 hover:text-primary hover:bg-primary-50 transition-all duration-200 border border-gray-200 hover:border-primary-300"
                 >
-                  <div className="w-8 h-8 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-full flex items-center justify-center">
+                  <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
                     {isAuthenticated ? (
                       <span className="text-white uppercase">
                         {user?.firstName[0]}
@@ -192,7 +184,7 @@ const Header = () => {
                             className="w-full flex items-center px-4 py-3 text-sm text-gray-700 hover:bg-gradient-to-r hover:from-green-500/10 hover:to-emerald-500/10 transition-all duration-200 group"
                             onClick={() => setUserDropdownOpen(false)}
                           >
-                            <div className="p-2 rounded-lg bg-green-100 text-green-600 mr-3 group-hover:scale-110 transition-transform duration-200 flex-shrink-0">
+                            <div className="p-2 rounded-lg bg-primary-100 text-primary mr-3 group-hover:scale-110 transition-transform duration-200 flex-shrink-0">
                               <DocumentTextIcon className="h-4 w-4" />
                             </div>
                             <div className="flex-1 text-left min-w-0">
@@ -210,7 +202,7 @@ const Header = () => {
                             className="w-full flex items-center px-4 py-3 text-sm text-gray-700 hover:bg-gradient-to-r hover:from-pink-500/10 hover:to-rose-500/10 transition-all duration-200 group"
                             onClick={() => setUserDropdownOpen(false)}
                           >
-                            <div className="p-2 rounded-lg bg-pink-100 text-pink-600 mr-3 group-hover:scale-110 transition-transform duration-200 flex-shrink-0">
+                            <div className="p-2 rounded-lg bg-accent/20 text-accent-dark mr-3 group-hover:scale-110 transition-transform duration-200 flex-shrink-0">
                               <HeartIcon className="h-4 w-4" />
                             </div>
                             <div className="flex-1 text-left min-w-0">
@@ -307,7 +299,7 @@ const Header = () => {
                               </div>
                               <div>
                                 <p className="font-medium text-gray-900">
-                                  Am deja cont
+                                  Intră în cont
                                 </p>
                                 <p className="text-xs text-gray-500">
                                   Conectează-te la contul existent
@@ -328,7 +320,7 @@ const Header = () => {
                               </div>
                               <div>
                                 <p className="font-medium text-gray-900">
-                                  Nu am cont
+                                  Creează cont
                                 </p>
                                 <p className="text-xs text-gray-500">
                                   Creează un cont nou și cere ofertă

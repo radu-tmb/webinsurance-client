@@ -5,7 +5,7 @@ import { RegisterForm } from '@e30alex/insuretech-insurance-forms-antd';
 
 function RegisterPage() {
   return (
-    <div className="bg-gradient-to-br from-blue-50 via-white to-indigo-50 py-20 flex items-center justify-center relative">
+    <div className="bg-neutral py-20 flex items-center justify-center relative">
       <div className="absolute inset-0 opacity-5">
         <div
           className="absolute inset-0"
@@ -17,7 +17,7 @@ function RegisterPage() {
       <div className="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-white rounded-2xl shadow-xl border border-gray-100 p-8 relative overflow-hidden">
           <div className="text-center mb-8">
-            <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center mx-auto mb-4">
               <ShieldCheckIcon className="w-8 h-8 text-white" />
             </div>
             <h1 className="text-2xl font-bold text-gray-900 mb-2">

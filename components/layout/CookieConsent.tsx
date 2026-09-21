@@ -32,7 +32,7 @@ const CookieConsent = () => {
 
   if (!showBanner) return null;
 
-  const linkButtonColor = '#F1840D';
+  const linkButtonColor = '#c5a059';
 
   return (
     <div
@@ -58,7 +58,7 @@ const CookieConsent = () => {
 
         <button
           onClick={handleAccept}
-          className="px-4 py-1 text-white font-semibold rounded hover:brightness-110 transition-colors"
+          className="px-4 py-1 text-primary font-semibold rounded hover:brightness-110 transition-colors"
           style={{ backgroundColor: linkButtonColor }}
         >
           Accept

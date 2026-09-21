@@ -29,8 +29,8 @@ export default function OptionalHouseInsurancePage() {
         icon={ShieldCheckIcon}
         title="Asigurare facultativă locuință online"
         description="Protejează-ți locuința cu asigurare facultativă online completă. Încheie rapid și simplu polița pe Asig24.ro și primește documentele direct pe email, pentru siguranța casei tale."
-        baseColor="orange"
-        accentColor="amber"
+        baseColor="blue"
+        accentColor="indigo"
       />
 
       <section className="py-8 px-4 sm:px-6 lg:px-8">

@@ -26,8 +26,8 @@ export default function PADInsurancePage() {
         icon={HomeIcon}
         title="Asigurare PAD online"
         description="Protejează-ți proprietatea cu asigurare PAD online. Încheie rapid polița PAD pentru locuința ta și primește documentele direct pe email. Acoperire pentru dezastre naturale."
-        baseColor="green"
-        accentColor="emerald"
+        baseColor="blue"
+        accentColor="indigo"
       />
 
       <section className="py-8 px-4 sm:px-6 lg:px-8">

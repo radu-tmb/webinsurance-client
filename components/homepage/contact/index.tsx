@@ -1,10 +1,6 @@
 'use client';
 
-import {
-  EnvelopeIcon,
-  MapPinIcon,
-  PhoneIcon,
-} from '@heroicons/react/24/outline';
+import { EnvelopeIcon, PhoneIcon } from '@heroicons/react/24/outline';
 import { useRouter } from 'next/navigation';
 
 const ContactSection = () => {
@@ -15,52 +11,60 @@ const ContactSection = () => {
   };
 
   return (
-    <section className="relative bg-gradient-to-r from-blue-900 via-indigo-900 to-purple-900 py-16 text-white overflow-hidden">
-      {/* Background Elements */}
+    <section className="relative bg-gradient-to-r from-primary via-primary-light to-primary-dark py-16 text-white overflow-hidden">
       <div className="absolute inset-0">
-        <div className="absolute top-0 left-1/4 w-64 h-64 bg-blue-400/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-purple-400/10 rounded-full blur-3xl"></div>
+        <div className="absolute top-0 left-1/4 w-64 h-64 bg-accent/10 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-primary-light/20 rounded-full blur-3xl"></div>
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="text-center space-y-6">
-          <div className="space-y-3">
-            <h2 className="text-2xl md:text-3xl font-bold">
-              Suntem aici pentru{' '}
-              <span className="bg-gradient-to-r from-accent to-accent-light bg-clip-text text-transparent">
-                tine
-              </span>
-            </h2>
-            <p className="text-lg opacity-90 max-w-2xl mx-auto">
-              Contactează-ne pentru o consultație gratuită și o ofertă
-              personalizată
-            </p>
-          </div>
+        <div className="text-center space-y-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 text-left">
+            <div className="space-y-4">
+              <h2 className="text-2xl md:text-3xl font-bold text-center md:text-left">
+                Sună Acum
+              </h2>
+              <div className="space-y-3">
+                <a
+                  href="tel:0711909111"
+                  className="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-lg p-3 border border-white/20 hover:bg-white/15 transition-colors"
+                >
+                  <PhoneIcon className="h-5 w-5 text-accent-light flex-shrink-0" />
+                  <span className="text-sm font-medium">
+                    Achiziții & Finanțări: 0711909111
+                  </span>
+                </a>
+                <a
+                  href="tel:0761446629"
+                  className="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-lg p-3 border border-white/20 hover:bg-white/15 transition-colors"
+                >
+                  <PhoneIcon className="h-5 w-5 text-accent-light flex-shrink-0" />
+                  <span className="text-sm font-medium">
+                    Asigurări: 0761446629
+                  </span>
+                </a>
+              </div>
+            </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-2xl mx-auto">
-            <a
-              href="tel:0741055712"
-              className="flex items-center justify-center space-x-2 bg-white/10 backdrop-blur-sm rounded-lg p-3 border border-white/20"
-            >
-              <PhoneIcon className="h-5 w-5 text-accent-light" />
-              <span className="text-sm font-medium">0741 055 712</span>
-            </a>
-            <a
-              href="mailto:contact@asig24.ro"
-              className="flex items-center justify-center space-x-2 bg-white/10 backdrop-blur-sm rounded-lg p-3 border border-white/20"
-            >
-              <EnvelopeIcon className="h-5 w-5 text-accent-light" />
-              <span className="text-sm font-medium">contact@asig24.ro</span>
-            </a>
-            <div className="flex items-center justify-center space-x-2 bg-white/10 backdrop-blur-sm rounded-lg p-3 border border-white/20">
-              <MapPinIcon className="h-5 w-5 text-accent-light" />
-              <span className="text-sm font-medium">Cluj-Napoca, România</span>
+            <div className="space-y-4">
+              <h2 className="text-2xl md:text-3xl font-bold text-center md:text-left">
+                Email
+              </h2>
+              <a
+                href="mailto:comenzi@webinsurance.ro"
+                className="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-lg p-3 border border-white/20 hover:bg-white/15 transition-colors"
+              >
+                <EnvelopeIcon className="h-5 w-5 text-accent-light flex-shrink-0" />
+                <span className="text-sm font-medium">
+                  comenzi@webinsurance.ro
+                </span>
+              </a>
             </div>
           </div>
 
           <button
             onClick={handleContact}
-            className="w-full max-w-sm mx-auto bg-gradient-to-r from-accent to-accent-light hover:from-accent-dark hover:to-accent px-6 py-3 rounded-xl font-semibold text-white shadow-lg hover:shadow-xl transition-all duration-300 focus:ring-2 focus:ring-accent focus:outline-none hover:scale-105 text-base"
+            className="w-full max-w-sm mx-auto bg-accent hover:bg-accent-light px-6 py-3 rounded-xl font-semibold text-primary shadow-lg hover:shadow-xl transition-all duration-300 focus:ring-2 focus:ring-accent focus:outline-none hover:scale-105 text-base"
           >
             Contactează-ne acum
           </button>
