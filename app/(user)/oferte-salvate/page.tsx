@@ -79,7 +79,15 @@ function SavedOffersPage() {
                 >
                   <div className="p-4 sm:p-6">
                     <div className="flex items-start gap-4 mb-4">
-                      {offer?.vendorLogo ? (
+                      {offer.order.orderType === PolicyType.PAD ? (
+                        <Image
+                          src="/images/paid.png"
+                          alt="PADROM"
+                          width={160}
+                          height={60}
+                          className="h-10 w-auto max-w-[160px] object-contain"
+                        />
+                      ) : offer?.vendorLogo ? (
                         <Image
                           src={offer.vendorLogo}
                           alt={offer.vendorCommercialName || 'Asigurator'}
