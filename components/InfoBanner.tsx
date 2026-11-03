@@ -1,10 +1,7 @@
 'use client';
 
 import {
-  CheckCircleIcon,
-  ClockIcon,
-  DocumentTextIcon,
-  SparklesIcon,
+  ExclamationTriangleIcon,
   UserPlusIcon,
   XMarkIcon,
 } from '@heroicons/react/24/outline';
@@ -54,11 +51,8 @@ const InfoBanner: React.FC = () => {
           {/* Left Side - Icon and Title */}
           <div className="flex-shrink-0">
             <div className="relative">
-              <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg">
-                <SparklesIcon className="h-8 w-8 text-white" />
-              </div>
-              <div className="absolute -top-2 -right-2 w-6 h-6 bg-accent rounded-full flex items-center justify-center">
-                <span className="text-xs font-bold text-primary">!</span>
+              <div className="w-16 h-16 bg-accent/20 rounded-2xl flex items-center justify-center shadow-lg">
+                <ExclamationTriangleIcon className="h-8 w-8 text-accent-dark" />
               </div>
             </div>
           </div>
@@ -66,72 +60,9 @@ const InfoBanner: React.FC = () => {
           {/* Right Side - Content */}
           <div className="flex-1 min-w-0">
             <div className="mb-4">
-              <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-2">
-                🚀 Creează-ți cont și beneficiezi de avantaje exclusive!
+              <h3 className="text-xl sm:text-2xl font-bold text-gray-900">
+                Creează cont și bucură-te de avantaje!
               </h3>
-              <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
-                Înregistrează-te gratuit și transformă experiența ta de
-                asigurare într-una personalizată și eficientă.
-              </p>
-            </div>
-
-            {/* Benefits Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
-              <div className="flex items-start gap-3 p-3 bg-white/60 rounded-xl border border-blue-100">
-                <div className="flex-shrink-0 w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center">
-                  <CheckCircleIcon className="h-5 w-5 text-green-600" />
-                </div>
-                <div>
-                  <h4 className="font-semibold text-gray-900 text-sm">
-                    Completare automată
-                  </h4>
-                  <p className="text-xs text-gray-600">
-                    Toate câmpurile se completează automat cu datele tale
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3 p-3 bg-white/60 rounded-xl border border-blue-100">
-                <div className="flex-shrink-0 w-8 h-8 bg-blue-100 rounded-lg flex items-center justify-center">
-                  <DocumentTextIcon className="h-5 w-5 text-blue-600" />
-                </div>
-                <div>
-                  <h4 className="font-semibold text-gray-900 text-sm">
-                    Polițe centralizate
-                  </h4>
-                  <p className="text-xs text-gray-600">
-                    Găsește toate polițele tale într-un singur loc
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3 p-3 bg-white/60 rounded-xl border border-blue-100">
-                <div className="flex-shrink-0 w-8 h-8 bg-accent/20 rounded-lg flex items-center justify-center">
-                  <ClockIcon className="h-5 w-5 text-accent-dark" />
-                </div>
-                <div>
-                  <h4 className="font-semibold text-gray-900 text-sm">
-                    Salvare progres
-                  </h4>
-                  <p className="text-xs text-gray-600">
-                    Salvează și continuă formularele mai târziu
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3 p-3 bg-white/60 rounded-xl border border-blue-100">
-                <div className="flex-shrink-0 w-8 h-8 bg-primary-100 rounded-lg flex items-center justify-center">
-                  <UserPlusIcon className="h-5 w-5 text-primary" />
-                </div>
-                <div>
-                  <h4 className="font-semibold text-gray-900 text-sm">
-                    Profil personalizat
-                  </h4>
-                  <p className="text-xs text-gray-600">
-                    Ofertă personalizată bazată pe istoricul tău
-                  </p>
-                </div>
-              </div>
             </div>
 
             {/* CTA Buttons */}
@@ -162,8 +93,8 @@ const InfoBanner: React.FC = () => {
             {/* Additional Info */}
             <div className="mt-4 p-3 bg-blue-100/50 rounded-lg border border-blue-200">
               <p className="text-xs text-blue-800 text-center">
-                💡 <strong>Bonus:</strong> Primești notificări despre expirarea
-                polițelor și oferte speciale!
+                💡 <strong>Bonus:</strong> Primești notificări înainte de
+                expirarea polițelor
               </p>
             </div>
           </div>

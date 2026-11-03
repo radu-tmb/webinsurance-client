@@ -6,9 +6,10 @@ import {
   HomeIcon,
   PhoneIcon,
   ShieldCheckIcon,
-  TruckIcon,
   UserIcon,
 } from '@heroicons/react/24/outline';
+
+import CarIcon from '@/components/icons/CarIcon';
 
 export const mainNavigation: NavigationItem[] = [
   {
@@ -27,7 +28,7 @@ export const mainNavigation: NavigationItem[] = [
       {
         name: 'ASIGURARE RCA',
         href: '/asigurare-rca',
-        icon: TruckIcon,
+        icon: CarIcon,
         description: 'Asigurare obligatorie pentru vehicule',
       },
       {
@@ -51,10 +52,10 @@ export const mainNavigation: NavigationItem[] = [
     ],
   },
   {
-    name: 'Soluții Auto WEBCAR.eu',
+    name: 'Import Auto WEBCAR.eu',
     href: '/solutii-webcar',
-    icon: TruckIcon,
-    description: 'Soluții Auto WEBCAR.eu',
+    icon: CarIcon,
+    description: 'Import Auto WEBCAR.eu',
   },
   {
     name: 'Contact',

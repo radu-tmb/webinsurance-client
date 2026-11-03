@@ -3,6 +3,7 @@ import {
   BoltIcon,
   ClipboardDocumentCheckIcon,
   DocumentDuplicateIcon,
+  ExclamationTriangleIcon,
   EyeIcon,
   GiftIcon,
   LifebuoyIcon,
@@ -12,17 +13,20 @@ import {
   TruckIcon,
 } from '@heroicons/react/24/outline';
 import { Metadata } from 'next';
+import Image from 'next/image';
+import Link from 'next/link';
 
 import WebcarCta from '@/components/webcar/WebcarCta';
+import { WEBCAR_SITE_URL } from '@/helpers/constants';
 
 export const metadata: Metadata = {
-  title: 'Soluții Auto WEBCAR.eu - WebInsurance',
+  title: 'Import Auto WEBCAR.eu - WebInsurance',
   description:
     'Cumperi o mașină din Europa și o asiguri super rapid, totul online, fără stres. WebInsurance și WEBCAR lucrează împreună pentru tine.',
   keywords:
     'WEBCAR, WebInsurance, mașini Europa, asigurări auto, import auto, finanțare auto',
   openGraph: {
-    title: 'Soluții Auto WEBCAR.eu - WebInsurance',
+    title: 'Import Auto WEBCAR.eu - WebInsurance',
     description:
       'Cumperi o mașină din Europa și o asiguri super rapid, totul online, fără stres.',
     type: 'website',
@@ -39,8 +43,7 @@ const ACCOUNT_BENEFITS = [
   },
   {
     title: 'Asigurări rapide, online',
-    description:
-      'Găsești și cumperi asigurări rapid, direct de pe internet.',
+    description: 'Găsești și cumperi asigurări rapid, direct de pe internet.',
     icon: BoltIcon,
   },
   {
@@ -113,26 +116,92 @@ const WEBCAR_OFFERS = [
 export default function WebcarSolutionsPage() {
   return (
     <>
-      <section className="relative bg-gradient-to-br from-primary via-primary-light to-primary-dark text-white pt-12 sm:pt-16 lg:pt-20 pb-12 sm:pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden z-0">
-        <div className="absolute inset-0">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_80%,rgba(43,84,138,0.35),transparent_50%)]"></div>
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(197,160,89,0.18),transparent_50%)]"></div>
-          <div className="absolute top-0 left-1/4 w-96 h-96 bg-accent/10 rounded-full blur-3xl"></div>
-          <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-primary-light/20 rounded-full blur-3xl"></div>
-        </div>
-
-        <div className="max-w-4xl mx-auto relative z-10 text-center">
-          <p className="inline-flex items-center rounded-full bg-white/10 border border-white/20 px-4 py-1.5 text-sm font-medium text-accent-light mb-6">
-            WebInsurance × WEBCAR.eu
+      <section className="relative z-0 overflow-hidden bg-neutral px-4 pb-12 pt-12 text-[#1e293b] sm:px-6 sm:pb-16 sm:pt-16 lg:px-8 lg:pt-20">
+        <div className="relative z-10 mx-auto max-w-4xl text-center">
+          <p className="mb-6 inline-flex items-center rounded-full border border-[#1e293b] bg-white px-4 py-1.5 text-sm font-medium text-[#1e293b]">
+            WebInsurance.ro × WEBCAR.eu
           </p>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
-            De ce să folosești WebInsurance și WEBCAR împreună?
+          <h1 className="mb-6 text-3xl font-bold leading-tight text-[#1e293b] sm:text-4xl md:text-5xl">
+            Alege-ți mașina perfectă pe WEBCAR.eu, apoi{' '}
+            <span className="text-accent">întoarce-te pe WebInsurance.ro</span>{' '}
+            să o asiguri instant și să câștigi bonusuri!
           </h1>
-          <p className="text-lg sm:text-xl text-blue-100 leading-relaxed max-w-3xl mx-auto">
-            Cele două platforme fac echipă ca să te ajute să cumperi o mașină
-            din Europa și să o asiguri super rapid, totul online, fără stres și
-            fără bătăi de cap.
-          </p>
+          <ul className="mx-auto max-w-3xl space-y-3 text-left text-base text-gray-700 sm:text-lg">
+            <li className="flex items-start gap-3">
+              <ExclamationTriangleIcon className="mt-1 h-5 w-5 flex-shrink-0 text-accent" />
+              <span>
+                Explorează ofertele pe WebCar, iar când ai luat decizia,
+                întoarce-te în contul tău WebInsurance.
+              </span>
+            </li>
+            <li className="flex items-start gap-3">
+              <ExclamationTriangleIcon className="mt-1 h-5 w-5 flex-shrink-0 text-accent" />
+              <span>
+                Te așteptăm cu asigurări rapide, 100% online, și{' '}
+                <span className="font-semibold text-accent">
+                  reduceri speciale
+                </span>{' '}
+                care conectează cele două platforme.
+              </span>
+            </li>
+            <li className="flex items-start gap-3">
+              <ExclamationTriangleIcon className="mt-1 h-5 w-5 flex-shrink-0 text-accent" />
+              <span>Tu conduci, noi ne asigurăm să o conduci fără griji.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="bg-neutral px-4 pb-4 sm:px-6 lg:px-8">
+        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
+          <a
+            href={WEBCAR_SITE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex h-full flex-col justify-center rounded-xl border border-[#1e293b] bg-white px-4 py-4 text-[#1e293b] transition-colors hover:bg-gray-200"
+          >
+            <p className="text-sm font-semibold text-gray-600">
+              Pas 1 - Cumpără în siguranță
+            </p>
+            <p className="mt-2 flex flex-wrap items-center gap-2 text-base font-bold">
+              Explorează
+              <Image
+                src="/images/logo-webcar.png"
+                alt="WEBCAR"
+                width={140}
+                height={32}
+                className="h-6 w-auto"
+                unoptimized
+              />
+            </p>
+            <p className="mt-2 text-sm text-gray-600">
+              Se deschide într-o fereastră nouă pentru a păstra WebInsurance
+              activ
+            </p>
+          </a>
+
+          <Link
+            href="/login"
+            className="flex h-full flex-col justify-center rounded-xl border border-[#1e293b] bg-white px-4 py-4 text-[#1e293b] transition-colors hover:bg-gray-200"
+          >
+            <p className="text-sm font-semibold text-gray-600">
+              Pas 2 - Protejează-ți investiția
+            </p>
+            <p className="mt-2 flex flex-wrap items-center gap-2 text-base font-bold">
+              Intră în contul
+              <Image
+                src="/images/logo-webinsurance.png"
+                alt="WebInsurance"
+                width={160}
+                height={32}
+                className="h-6 w-auto"
+                unoptimized
+              />
+            </p>
+            <p className="mt-2 text-sm text-gray-600">
+              Creează cont sau asigură rapid mașina aleasă
+            </p>
+          </Link>
         </div>
       </section>
 
@@ -272,30 +341,26 @@ export default function WebcarSolutionsPage() {
         </div>
       </section>
 
-      <section className="relative bg-gradient-to-r from-primary via-primary-light to-primary-dark py-12 sm:py-16 text-white overflow-hidden">
-        <div className="absolute inset-0">
-          <div className="absolute top-0 left-1/4 w-64 h-64 bg-accent/10 rounded-full blur-3xl"></div>
-          <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-primary-light/20 rounded-full blur-3xl"></div>
-        </div>
-
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <WebcarCta
-            variant="dark"
-            title="Ce poți face acum:"
-            note={
-              <>
-                Dacă intri din nou în cont sau{' '}
-                <a
-                  href="tel:0711909111"
-                  className="font-semibold text-accent-light hover:text-white underline underline-offset-2"
-                >
-                  ne suni la telefon
-                </a>
-                , echipa noastră va avea grijă să primești și să folosești toate
-                avantajele fix la momentul potrivit.
-              </>
-            }
-          />
+      <section className="bg-neutral py-12 sm:py-16">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg sm:p-8">
+            <WebcarCta
+              title="Ce poți face acum:"
+              note={
+                <>
+                  Dacă intri din nou în cont sau{' '}
+                  <a
+                    href="tel:0711909111"
+                    className="font-semibold text-accent hover:text-accent-dark underline underline-offset-2"
+                  >
+                    ne suni la telefon
+                  </a>
+                  , echipa noastră va avea grijă să primești și să folosești
+                  toate avantajele fix la momentul potrivit.
+                </>
+              }
+            />
+          </div>
         </div>
       </section>
     </>

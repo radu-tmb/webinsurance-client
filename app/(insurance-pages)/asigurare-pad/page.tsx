@@ -1,17 +1,17 @@
-import { HomeIcon } from '@heroicons/react/24/outline';
 import { Metadata } from 'next';
 
+import AccountBenefits from '@/components/AccountBenefits';
 import InfoBanner from '@/components/InfoBanner';
 import PageHeader from '@/components/layout/PageHeader';
 import { PadWizard as PADWizard } from '@e30alex/insuretech-insurance-forms-antd';
 
 export const metadata: Metadata = {
-  title: 'Asigurare PAD online – Încheie polița rapid pe Asig24.ro',
+  title: 'Asigurare pentru LOCUINȚĂ online - WebInsurance',
   description:
     'Încheie asigurarea PAD pentru proprietatea ta. Proces rapid, prețuri competitive și documente livrate pe email. Protecție completă pentru proprietăți.',
   keywords: 'asigurare PAD, asigurare proprietate, asigurare locuință, România',
   openGraph: {
-    title: 'Asigurare PAD online – Încheie polița rapid pe Asig24.ro',
+    title: 'Asigurare pentru LOCUINȚĂ online - WebInsurance',
     description:
       'Încheie asigurarea PAD pentru proprietatea ta. Proces rapid, prețuri competitive și documente livrate pe email. Protecție completă pentru proprietăți.',
     type: 'website',
@@ -23,11 +23,9 @@ export default function PADInsurancePage() {
   return (
     <>
       <PageHeader
-        icon={HomeIcon}
-        title="Asigurare PAD online"
-        description="Protejează-ți proprietatea cu asigurare PAD online. Încheie rapid polița PAD pentru locuința ta și primește documentele direct pe email. Acoperire pentru dezastre naturale."
-        baseColor="blue"
-        accentColor="indigo"
+        variant="light"
+        title="Asigurare pentru LOCUINȚĂ online"
+        description="Asigurarea PAD este obligatorie pentru protejarea oricărei locuințe din România."
       />
 
       <section className="py-8 px-4 sm:px-6 lg:px-8">
@@ -37,6 +35,8 @@ export default function PADInsurancePage() {
       </section>
 
       <PADWizard />
+
+      <AccountBenefits />
     </>
   );
 }

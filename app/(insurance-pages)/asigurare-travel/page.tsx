@@ -1,20 +1,20 @@
-import { GlobeAltIcon } from '@heroicons/react/24/outline';
 import { Metadata } from 'next';
 
+import AccountBenefits from '@/components/AccountBenefits';
 import InfoBanner from '@/components/InfoBanner';
 import PageHeader from '@/components/layout/PageHeader';
 import { TravelWizard } from '@e30alex/insuretech-insurance-forms-antd';
 
 export const metadata: Metadata = {
   title:
-    'Asigurare de călătorie online – Protecție pentru călătoriile tale | Asig24.ro',
+    'Asigurare de CĂLĂTORIE online - WebInsurance',
   description:
     'Încheie online asigurarea medicală pentru călătorie. Protecție completă în străinătate, proces rapid și documentele livrate pe email. Începe acum!',
   keywords:
     'asigurare travel, asigurare calatorie, asigurare medicala, asigurare online',
   openGraph: {
     title:
-      'Asigurare de călătorie online – Protecție pentru călătoriile tale | Asig24.ro',
+      'Asigurare de CĂLĂTORIE online - WebInsurance',
     description:
       'Încheie online asigurarea medicală pentru călătorie. Protecție completă în străinătate, proces rapid și documentele livrate pe email. Începe acum!',
     type: 'website',
@@ -26,11 +26,9 @@ export default function TravelInsurancePage() {
   return (
     <>
       <PageHeader
-        icon={GlobeAltIcon}
-        title="Asigurare Travel online"
-        description="Protejează-te în timpul călătoriilor cu asigurări de călătorie complete și accesibile. Acoperire medicală, anulare călătorie și bagaje."
-        baseColor="blue"
-        accentColor="indigo"
+        variant="light"
+        title="Asigurare de CĂLĂTORIE online"
+        description="Protejează-te în orice călătorie cu o asigurare completă și accesibilă. Beneficiezi de acoperire pentru urgențe medicale, anularea zborului și siguranța bagajelor."
       />
 
       <section className="py-8 px-4 sm:px-6 lg:px-8">
@@ -40,6 +38,8 @@ export default function TravelInsurancePage() {
       </section>
 
       <TravelWizard />
+
+      <AccountBenefits />
     </>
   );
 }

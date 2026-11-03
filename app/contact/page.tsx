@@ -78,7 +78,7 @@ const FaqColumn = ({ title, items }: { title: string; items: FaqItem[] }) => {
 };
 
 export const metadata: Metadata = {
-  title: 'Contactează-ne - Asig24 | Suport și asistență',
+  title: 'Contact - WebInsurance',
   description:
     'Contactează echipa Asig24 pentru asistență și suport. Suntem aici să te ajutăm cu toate întrebările tale despre asigurări.',
   openGraph: {
@@ -104,8 +104,9 @@ export default function ContactPage() {
                 Contact
               </h1>
               <p className="text-gray-600 text-sm sm:text-base">
-                Suntem aici pentru a răspunde întrebărilor tale sau pentru a-ți
-                oferi informații suplimentare despre serviciile noastre.
+                Ai nevoie de informații rapid? Sună-ne direct, trimite-ne un
+                mesaj pe WhatsApp sau folosește formularul și îți vom răspunde
+                în cel mai scurt timp.
               </p>
             </div>
           </div>
@@ -129,10 +130,10 @@ export default function ContactPage() {
                   Email
                 </h3>
                 <a
-                  href="mailto:contact@asig24.ro"
+                  href="mailto:contact@webinsurance.ro"
                   className="mt-1 text-sm sm:text-base text-blue-700 hover:text-blue-400 transition-colors duration-200"
                 >
-                  contact@asig24.ro
+                  contact@webinsurance.ro
                 </a>
                 <p className="text-xs sm:text-sm text-gray-500">
                   Răspundem în maxim 24 de ore
@@ -149,10 +150,16 @@ export default function ContactPage() {
                   Telefon
                 </h3>
                 <a
-                  href="tel:+40741055712"
-                  className="mt-1 text-sm sm:text-base text-gray-600 hover:text-blue-500 transition-colors duration-200"
+                  href="tel:0711909111"
+                  className="mt-1 block text-sm sm:text-base text-gray-600 hover:text-blue-500 transition-colors duration-200"
                 >
-                  0741 055 712
+                  Achiziții & Finanțări: 0711909111
+                </a>
+                <a
+                  href="tel:0724906906"
+                  className="mt-1 block text-sm sm:text-base text-gray-600 hover:text-blue-500 transition-colors duration-200"
+                >
+                  Asigurări: 0724906906
                 </a>
                 <p className="text-xs sm:text-sm text-gray-500">
                   Luni-Vineri, 9:00-18:00

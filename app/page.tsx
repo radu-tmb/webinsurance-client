@@ -8,21 +8,21 @@ import ServicesSection from '@/components/homepage/services';
 
 export const metadata: Metadata = {
   title:
-    'Asig24.ro - Asigurări online | Protecție completă pentru viitorul tău',
+    'WebInsurance - Asigurări online, Import Auto şi Finanţare',
   description:
     'Descoperă cele mai bune oferte de asigurări online. RCA, CASCO, locuință, viață, travel și multe altele. Prețuri competitive și servicii profesionale.',
   keywords:
     'asigurări, RCA, CASCO, locuință, viață, travel, business, online, România',
   openGraph: {
-    title: 'Asig24 - Asigurări online',
+    title: 'WebInsurance - Asigurări online',
     description:
       'Protecție completă pentru viitorul tău cu cele mai bune oferte de asigurări.',
     type: 'website',
-    url: 'https://asig24.ro',
+    url: 'https://webinsurance.ro',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Asig24 - Asigurări online',
+    title: 'WebInsurance - Asigurări online',
     description: 'Protecție completă pentru viitorul tău.',
   },
 };

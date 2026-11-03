@@ -1,8 +1,8 @@
 export const brand = {
-  name: 'Asig24',
-  phone: '0741 055 712',
-  phoneHref: 'tel:0741055712',
-  whatsappUrl: 'https://wa.me/+40741055712',
-  email: 'contact@asig24.ro',
+  name: 'WebInsurance',
+  phone: '0724 906 906',
+  phoneHref: 'tel:0724906906',
+  whatsappUrl: 'https://wa.me/+40724906906',
+  email: 'contact@webinsurance.ro',
   termsHref: '/termeni-si-conditii',
 };

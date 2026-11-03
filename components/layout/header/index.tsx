@@ -97,11 +97,11 @@ const Header = () => {
               <Link href="/" className="flex items-center space-x-3 group">
                 <div>
                   <Image
-                    src="/images/logo.svg"
-                    alt="Webinsurance Logo"
+                    src="/images/logo-webinsurance.png"
+                    alt="webinsurance.ro"
                     width={543}
                     height={96}
-                    className="w-48 h-auto lg:w-72"
+                    className="w-48 h-auto lg:w-64"
                     unoptimized
                     priority
                   />

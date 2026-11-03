@@ -23,7 +23,7 @@ const TopBar = () => {
           </Link>
 
           <Link
-            href="mailto:contact@asig24.ro"
+            href="mailto:contact@webinsurance.ro"
             className="flex sm:hidden items-center space-x-2 sm:space-x-3 group cursor-pointer hover:bg-white/10 rounded-lg px-2 sm:px-3 py-1 transition-all duration-200"
           >
             <EnvelopeIcon className="h-4 w-4 sm:h-5 sm:w-5 text-accent group-hover:text-white transition-colors" />
