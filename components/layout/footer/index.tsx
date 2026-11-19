@@ -85,23 +85,18 @@ const Footer = () => {
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 mb-8">
           {/* Company Info */}
           <div className="lg:col-span-1">
-            <div className="flex items-center space-x-3 mb-4">
+            <div className="mb-4">
               <Image
-                src="/images/w-ins-icon-gold-plin.png"
-                alt=""
-                width={40}
-                height={40}
-                className="h-10 w-10 rounded-xl"
+                src="/images/logo-webinsurance.svg"
+                alt="webinsurance.ro"
+                width={543}
+                height={96}
+                className="h-auto w-48"
                 unoptimized
               />
-              <div>
-                <h3 className="text-xl font-bold text-[#1e293b]">
-                  webinsurance.ro
-                </h3>
-                <p className="text-sm text-gray-600">
-                  Asigurări rapide. Import Auto. Garanție și Finanțare.
-                </p>
-              </div>
+              <p className="mt-3 text-sm text-gray-600">
+                Asigurări rapide. Import Auto. Garanție și Finanțare.
+              </p>
             </div>
             <p className="text-gray-700 mb-6 leading-relaxed font-semibold">
               WebInsurance.ro × WEBCAR.eu
@@ -183,7 +178,9 @@ const Footer = () => {
           {/* Newsletter & Social */}
           <div className="lg:col-span-1">
             <div>
-              <h4 className="text-lg font-semibold text-[#1e293b] mb-4">&nbsp;</h4>
+              <h4 className="text-lg font-semibold text-[#1e293b] mb-4">
+                &nbsp;
+              </h4>
               <div className="flex space-x-4 mb-6">
                 {navigation.social.map(item => (
                   <a
@@ -240,8 +237,11 @@ const Footer = () => {
                 <BuildingOfficeIcon className="h-8 w-8 text-accent" />
                 <p className="text-sm font-medium text-[#1e293b]">
                   Distribuția polițelor de asigurare se realizează prin
-                  platforma webinsurance.ro, Cod RAF “Horea Gal” în calitate de
-                  asistent în brokeraj al Inter Broker de Asigurare
+                  platforma webinsurance.ro.
+                  <br />
+                  Agent: <span className="font-semibold">Gal Horea Mihai</span>,
+                  Cod RAF: <span className="font-semibold">43176</span>, în
+                  calitate de asistent în brokeraj al Inter Broker de Asigurare
                 </p>
               </div>
 

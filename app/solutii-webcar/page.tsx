@@ -121,10 +121,19 @@ export default function WebcarSolutionsPage() {
           <p className="mb-6 inline-flex items-center rounded-full border border-[#1e293b] bg-white px-4 py-1.5 text-sm font-medium text-[#1e293b]">
             WebInsurance.ro × WEBCAR.eu
           </p>
-          <h1 className="mb-6 text-3xl font-bold leading-tight text-[#1e293b] sm:text-4xl md:text-5xl">
-            Alege-ți mașina perfectă pe WEBCAR.eu, apoi{' '}
-            <span className="text-accent">întoarce-te pe WebInsurance.ro</span>{' '}
-            să o asiguri instant și să câștigi bonusuri!
+          <h1 className="mx-auto mb-6 max-w-3xl text-2xl font-bold leading-snug text-[#1e293b] sm:text-3xl md:text-4xl">
+            <span className="sm:block">
+              Alege-ți mașina perfectă pe WEBCAR.eu,
+            </span>{' '}
+            <span className="sm:block">
+              apoi{' '}
+              <span className="text-accent">
+                întoarce-te pe WebInsurance.ro
+              </span>
+            </span>{' '}
+            <span className="sm:block">
+              să o asiguri instant și să câștigi bonusuri!
+            </span>
           </h1>
           <ul className="mx-auto max-w-3xl space-y-3 text-left text-base text-gray-700 sm:text-lg">
             <li className="flex items-start gap-3">
@@ -154,16 +163,16 @@ export default function WebcarSolutionsPage() {
 
       <section className="bg-neutral px-4 pb-4 sm:px-6 lg:px-8">
         <div className="mx-auto grid max-w-5xl grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
-          <a
-            href={WEBCAR_SITE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex h-full flex-col justify-center rounded-xl border border-[#1e293b] bg-white px-4 py-4 text-[#1e293b] transition-colors hover:bg-gray-200"
-          >
-            <p className="text-sm font-semibold text-gray-600">
+          <div className="flex h-full flex-col">
+            <p className="mb-2 text-sm font-semibold text-gray-600">
               Pas 1 - Cumpără în siguranță
             </p>
-            <p className="mt-2 flex flex-wrap items-center gap-2 text-base font-bold">
+            <a
+              href={WEBCAR_SITE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex w-full flex-wrap items-center justify-center gap-2 rounded-xl border border-[#1e293b] bg-white px-4 py-4 text-base font-bold text-[#1e293b] transition-colors hover:bg-gray-200"
+            >
               Explorează
               <Image
                 src="/images/logo-webcar.png"
@@ -173,35 +182,35 @@ export default function WebcarSolutionsPage() {
                 className="h-6 w-auto"
                 unoptimized
               />
-            </p>
+            </a>
             <p className="mt-2 text-sm text-gray-600">
               Se deschide într-o fereastră nouă pentru a păstra WebInsurance
               activ
             </p>
-          </a>
+          </div>
 
-          <Link
-            href="/login"
-            className="flex h-full flex-col justify-center rounded-xl border border-[#1e293b] bg-white px-4 py-4 text-[#1e293b] transition-colors hover:bg-gray-200"
-          >
-            <p className="text-sm font-semibold text-gray-600">
+          <div className="flex h-full flex-col">
+            <p className="mb-2 text-sm font-semibold text-gray-600">
               Pas 2 - Protejează-ți investiția
             </p>
-            <p className="mt-2 flex flex-wrap items-center gap-2 text-base font-bold">
+            <Link
+              href="/login"
+              className="flex w-full flex-wrap items-center justify-center gap-2 rounded-xl border border-[#1e293b] bg-white px-4 py-4 text-base font-bold text-[#1e293b] transition-colors hover:bg-gray-200"
+            >
               Intră în contul
               <Image
-                src="/images/logo-webinsurance.png"
+                src="/images/logo-webinsurance.svg"
                 alt="WebInsurance"
                 width={160}
                 height={32}
                 className="h-6 w-auto"
                 unoptimized
               />
-            </p>
+            </Link>
             <p className="mt-2 text-sm text-gray-600">
               Creează cont sau asigură rapid mașina aleasă
             </p>
-          </Link>
+          </div>
         </div>
       </section>
 
