@@ -8,6 +8,7 @@ import {
   PhoneIcon,
   ScaleIcon,
   ShieldCheckIcon,
+  WrenchScrewdriverIcon,
 } from '@heroicons/react/24/outline';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -19,6 +20,11 @@ const Footer = () => {
   const navigation = {
     services: [
       { name: 'RCA', href: '/asigurare-rca', icon: CarIcon },
+      {
+        name: 'CASCO',
+        href: '/asigurare-casco',
+        icon: WrenchScrewdriverIcon,
+      },
       {
         name: 'Import Auto WEBCAR.eu',
         href: '/solutii-webcar',

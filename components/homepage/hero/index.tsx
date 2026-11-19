@@ -55,12 +55,20 @@ const HeroSection = () => {
               />
             </div>
 
-            <HeroCard
-              href="/asigurare-malpraxis"
-              title="MALPRAXIS"
-              subtitle="Răspundere civilă profesională"
-              ctaText="Calculează"
-            />
+            <div className="grid grid-cols-2 gap-2 sm:gap-3">
+              <HeroCard
+                href="/asigurare-casco"
+                title="CASCO"
+                subtitle="Asigurare facultativă auto"
+                ctaText="Calculează"
+              />
+              <HeroCard
+                href="/asigurare-malpraxis"
+                title="MALPRAXIS"
+                subtitle="Răspundere civilă profesională"
+                ctaText="Calculează"
+              />
+            </div>
           </div>
         </div>
       </div>

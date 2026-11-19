@@ -21,6 +21,7 @@ const INSURANCE_SERVICES: ServiceItem[] = [
   {
     title: 'CASCO',
     description: 'protecție completă pentru propriul vehicul.',
+    href: '/asigurare-casco',
   },
   {
     title: 'Asigurări de locuințe',

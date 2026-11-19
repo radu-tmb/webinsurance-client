@@ -8,6 +8,7 @@ import {
   PhoneIcon,
   ShieldCheckIcon,
   UserIcon,
+  WrenchScrewdriverIcon,
 } from '@heroicons/react/24/outline';
 
 import CarIcon from '@/components/icons/CarIcon';
@@ -31,6 +32,12 @@ export const mainNavigation: NavigationItem[] = [
         href: '/asigurare-rca',
         icon: CarIcon,
         description: 'Asigurare obligatorie pentru vehicule',
+      },
+      {
+        name: 'ASIGURARE CASCO',
+        href: '/asigurare-casco',
+        icon: WrenchScrewdriverIcon,
+        description: 'Asigurare facultativă pentru vehicule',
       },
       {
         name: 'ASIGURARE TRAVEL',

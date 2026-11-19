@@ -39,6 +39,8 @@ function SavedOffersPage() {
         return `/asigurare-pad/oferta?id=${orderId}`;
       case PolicyType.House:
         return `/asigurare-facultativa-locuinta/oferta?id=${orderId}`;
+      case PolicyType.Casco:
+        return `/asigurare-casco/oferta?id=${orderId}`;
       case PolicyType.Malpraxis:
         return `/asigurare-malpraxis/oferta?id=${orderId}`;
       default:
