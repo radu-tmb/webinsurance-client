@@ -5,6 +5,7 @@ import {
   GlobeAltIcon,
   HeartIcon,
   HomeIcon,
+  LifebuoyIcon,
   PhoneIcon,
   ShieldCheckIcon,
   UserIcon,
@@ -38,6 +39,12 @@ export const mainNavigation: NavigationItem[] = [
         href: '/asigurare-casco',
         icon: WrenchScrewdriverIcon,
         description: 'Asigurare facultativă pentru vehicule',
+      },
+      {
+        name: 'ASIGURARE ASISTENȚĂ RUTIERĂ',
+        href: '/asigurare-asistenta-rutiera',
+        icon: LifebuoyIcon,
+        description: 'Tractare și depanare 24/7',
       },
       {
         name: 'ASIGURARE TRAVEL',

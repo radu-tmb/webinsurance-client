@@ -69,6 +69,13 @@ const HeroSection = () => {
                 ctaText="Calculează"
               />
             </div>
+
+            <HeroCard
+              href="/asigurare-asistenta-rutiera"
+              title="ASISTENȚĂ RUTIERĂ"
+              subtitle="Tractare și depanare 24/7"
+              ctaText="Calculează"
+            />
           </div>
         </div>
       </div>

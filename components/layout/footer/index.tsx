@@ -4,6 +4,7 @@ import {
   EnvelopeIcon,
   GlobeAltIcon,
   HomeIcon,
+  LifebuoyIcon,
   MapPinIcon,
   PhoneIcon,
   ScaleIcon,
@@ -24,6 +25,11 @@ const Footer = () => {
         name: 'CASCO',
         href: '/asigurare-casco',
         icon: WrenchScrewdriverIcon,
+      },
+      {
+        name: 'ASISTENȚĂ RUTIERĂ',
+        href: '/asigurare-asistenta-rutiera',
+        icon: LifebuoyIcon,
       },
       {
         name: 'Import Auto WEBCAR.eu',

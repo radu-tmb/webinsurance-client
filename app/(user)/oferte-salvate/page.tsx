@@ -43,6 +43,8 @@ function SavedOffersPage() {
         return `/asigurare-casco/oferta?id=${orderId}`;
       case PolicyType.Malpraxis:
         return `/asigurare-malpraxis/oferta?id=${orderId}`;
+      case PolicyType.RoadAssistance:
+        return `/asigurare-asistenta-rutiera/oferta?id=${orderId}`;
       default:
         return '#';
     }

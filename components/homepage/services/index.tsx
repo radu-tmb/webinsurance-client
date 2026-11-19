@@ -11,6 +11,7 @@ const INSURANCE_SERVICES: ServiceItem[] = [
   {
     title: 'Asistență rutieră',
     description: 'ajutor rapid în orice situație pe drum.',
+    href: '/asigurare-asistenta-rutiera',
   },
   {
     title: 'RCA',
