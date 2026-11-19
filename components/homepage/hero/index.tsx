@@ -54,6 +54,13 @@ const HeroSection = () => {
                 ctaText="Calculează"
               />
             </div>
+
+            <HeroCard
+              href="/asigurare-malpraxis"
+              title="MALPRAXIS"
+              subtitle="Răspundere civilă profesională"
+              ctaText="Calculează"
+            />
           </div>
         </div>
       </div>

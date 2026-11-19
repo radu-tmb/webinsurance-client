@@ -1,4 +1,5 @@
 import {
+  BriefcaseIcon,
   BuildingOfficeIcon,
   EnvelopeIcon,
   GlobeAltIcon,
@@ -33,6 +34,11 @@ const Footer = () => {
         name: 'Asigurare facultativă locuințe',
         href: '/asigurare-facultativa-locuinta',
         icon: ShieldCheckIcon,
+      },
+      {
+        name: 'MALPRAXIS',
+        href: '/asigurare-malpraxis',
+        icon: BriefcaseIcon,
       },
     ],
     social: [

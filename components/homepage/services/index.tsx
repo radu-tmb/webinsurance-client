@@ -44,6 +44,12 @@ const INSURANCE_SERVICES: ServiceItem[] = [
     title: 'Asigurări de bunuri',
     description: 'protecție pentru obiecte valoroase.',
   },
+  {
+    title: 'Asigurări de malpraxis',
+    description:
+      'răspundere civilă profesională pentru personalul medical și farmaceutic.',
+    href: '/asigurare-malpraxis',
+  },
 ];
 
 const WEBCAR_SERVICES: ServiceItem[] = [

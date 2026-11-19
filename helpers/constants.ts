@@ -1,4 +1,5 @@
 import {
+  BriefcaseIcon,
   DocumentTextIcon,
   EnvelopeIcon,
   GlobeAltIcon,
@@ -48,6 +49,12 @@ export const mainNavigation: NavigationItem[] = [
         href: '/asigurare-facultativa-locuinta',
         icon: ShieldCheckIcon,
         description: 'Asigurare suplimentară pentru locuințe',
+      },
+      {
+        name: 'ASIGURARE MALPRAXIS',
+        href: '/asigurare-malpraxis',
+        icon: BriefcaseIcon,
+        description: 'Răspundere civilă profesională pentru personal medical',
       },
     ],
   },
