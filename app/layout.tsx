@@ -19,6 +19,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://webinsurance.ro'),
+  manifest: '/site.webmanifest',
   title: 'WebInsurance - Asigurări online',
   description:
     'Asigurări online - Asigurări RCA, CASCO, locuință, viață, travel și multe altele. Prețuri competitive și servicii profesionale.',
