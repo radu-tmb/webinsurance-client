@@ -26,8 +26,7 @@ const INSURANCE_SERVICES: ServiceItem[] = [
   },
   {
     title: 'Asigurări de locuințe',
-    description:
-      'acoperire pentru clădiri și chiriași (PAD + facultative).',
+    description: 'acoperire pentru clădiri și chiriași (PAD + facultative).',
   },
   {
     title: 'Asigurări de viață',
@@ -78,8 +77,7 @@ const WEBCAR_SERVICES: ServiceItem[] = [
   },
   {
     title: 'Verificare kilometri și istoric',
-    description:
-      'doar vehicule cu kilometraj real și fără incidente majore.',
+    description: 'doar vehicule cu kilometraj real și fără incidente majore.',
   },
   {
     title: 'Garanție Basic + Extinsă',
@@ -95,8 +93,7 @@ const WEBCAR_SERVICES: ServiceItem[] = [
   },
   {
     title: 'Înmatriculare',
-    description:
-      'gestionarea completă a procesului, fără drumuri la ghișee.',
+    description: 'gestionarea completă a procesului, fără drumuri la ghișee.',
   },
   {
     title: 'Omologare RAR',

@@ -1,9 +1,9 @@
+import { CascoWizard } from '@e30alex/insuretech-insurance-forms-antd';
 import { Metadata } from 'next';
 
 import AccountBenefits from '@/components/AccountBenefits';
 import InfoBanner from '@/components/InfoBanner';
 import PageHeader from '@/components/layout/PageHeader';
-import { CascoWizard } from '@e30alex/insuretech-insurance-forms-antd';
 
 export const metadata: Metadata = {
   title: 'Asigurare CASCO online - WebInsurance',

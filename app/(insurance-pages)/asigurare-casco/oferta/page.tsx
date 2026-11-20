@@ -1,5 +1,11 @@
-import { getOrderService, InsuranceType } from '@e30alex/insuretech-insurance-core-client';
-import { CascoOrder, OrderNotFound } from '@e30alex/insuretech-insurance-forms-antd';
+import {
+  InsuranceType,
+  getOrderService,
+} from '@e30alex/insuretech-insurance-core-client';
+import {
+  CascoOrder,
+  OrderNotFound,
+} from '@e30alex/insuretech-insurance-forms-antd';
 
 export default async function CascoOffer({
   searchParams,
