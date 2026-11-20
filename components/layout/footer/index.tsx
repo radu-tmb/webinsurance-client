@@ -1,12 +1,15 @@
 import {
+  BriefcaseIcon,
   BuildingOfficeIcon,
   EnvelopeIcon,
   GlobeAltIcon,
   HomeIcon,
+  LifebuoyIcon,
   MapPinIcon,
   PhoneIcon,
   ScaleIcon,
   ShieldCheckIcon,
+  WrenchScrewdriverIcon,
 } from '@heroicons/react/24/outline';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -18,6 +21,16 @@ const Footer = () => {
   const navigation = {
     services: [
       { name: 'RCA', href: '/asigurare-rca', icon: CarIcon },
+      {
+        name: 'CASCO',
+        href: '/asigurare-casco',
+        icon: WrenchScrewdriverIcon,
+      },
+      {
+        name: 'ASISTENȚĂ RUTIERĂ',
+        href: '/asigurare-asistenta-rutiera',
+        icon: LifebuoyIcon,
+      },
       {
         name: 'Import Auto WEBCAR.eu',
         href: '/solutii-webcar',
@@ -33,6 +46,11 @@ const Footer = () => {
         name: 'Asigurare facultativă locuințe',
         href: '/asigurare-facultativa-locuinta',
         icon: ShieldCheckIcon,
+      },
+      {
+        name: 'MALPRAXIS',
+        href: '/asigurare-malpraxis',
+        icon: BriefcaseIcon,
       },
     ],
     social: [

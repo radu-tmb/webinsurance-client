@@ -1,12 +1,15 @@
 import {
+  BriefcaseIcon,
   DocumentTextIcon,
   EnvelopeIcon,
   GlobeAltIcon,
   HeartIcon,
   HomeIcon,
+  LifebuoyIcon,
   PhoneIcon,
   ShieldCheckIcon,
   UserIcon,
+  WrenchScrewdriverIcon,
 } from '@heroicons/react/24/outline';
 
 import CarIcon from '@/components/icons/CarIcon';
@@ -32,6 +35,18 @@ export const mainNavigation: NavigationItem[] = [
         description: 'Asigurare obligatorie pentru vehicule',
       },
       {
+        name: 'ASIGURARE CASCO',
+        href: '/asigurare-casco',
+        icon: WrenchScrewdriverIcon,
+        description: 'Asigurare facultativă pentru vehicule',
+      },
+      {
+        name: 'ASIGURARE ASISTENȚĂ RUTIERĂ',
+        href: '/asigurare-asistenta-rutiera',
+        icon: LifebuoyIcon,
+        description: 'Tractare și depanare 24/7',
+      },
+      {
         name: 'ASIGURARE TRAVEL',
         href: '/asigurare-travel',
         icon: GlobeAltIcon,
@@ -48,6 +63,12 @@ export const mainNavigation: NavigationItem[] = [
         href: '/asigurare-facultativa-locuinta',
         icon: ShieldCheckIcon,
         description: 'Asigurare suplimentară pentru locuințe',
+      },
+      {
+        name: 'ASIGURARE MALPRAXIS',
+        href: '/asigurare-malpraxis',
+        icon: BriefcaseIcon,
+        description: 'Răspundere civilă profesională pentru personal medical',
       },
     ],
   },

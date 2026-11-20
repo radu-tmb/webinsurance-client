@@ -1,11 +1,13 @@
 'use client';
 
+import {
+  PolicyType,
+  useSavedOffers,
+} from '@e30alex/insuretech-insurance-core-client';
+import { PoliciesTypeFilters } from '@e30alex/insuretech-insurance-forms-antd';
 import { Button } from 'antd';
 import Image from 'next/image';
 import { useMemo, useState } from 'react';
-
-import { PolicyType, useSavedOffers } from '@e30alex/insuretech-insurance-core-client';
-import { PoliciesTypeFilters } from '@e30alex/insuretech-insurance-forms-antd';
 
 function SavedOffersPage() {
   const [selectedPolicyType, setSelectedPolicyType] = useState<PolicyType>(
@@ -39,6 +41,12 @@ function SavedOffersPage() {
         return `/asigurare-pad/oferta?id=${orderId}`;
       case PolicyType.House:
         return `/asigurare-facultativa-locuinta/oferta?id=${orderId}`;
+      case PolicyType.Casco:
+        return `/asigurare-casco/oferta?id=${orderId}`;
+      case PolicyType.Malpraxis:
+        return `/asigurare-malpraxis/oferta?id=${orderId}`;
+      case PolicyType.RoadAssistance:
+        return `/asigurare-asistenta-rutiera/oferta?id=${orderId}`;
       default:
         return '#';
     }
