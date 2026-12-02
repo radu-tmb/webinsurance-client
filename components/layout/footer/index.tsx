@@ -1,3 +1,4 @@
+import { WhatsAppOutlined } from '@ant-design/icons';
 import {
   BriefcaseIcon,
   BuildingOfficeIcon,
@@ -16,6 +17,21 @@ import Link from 'next/link';
 import React from 'react';
 
 import CarIcon from '@/components/icons/CarIcon';
+
+const footerPhoneNumbers = [
+  {
+    label: 'Achiziții & Finanțări',
+    display: '0711909111',
+    tel: 'tel:0711909111',
+    whatsapp: 'https://wa.me/+40711909111',
+  },
+  {
+    label: 'Asigurări',
+    display: '0724906906',
+    tel: 'tel:0724906906',
+    whatsapp: 'https://wa.me/+40724906906',
+  },
+];
 
 const Footer = () => {
   const navigation = {
@@ -215,16 +231,32 @@ const Footer = () => {
 
             {/* Contact Info */}
             <div className="space-y-3">
-              <a href="tel:0711909111" className="flex items-center space-x-3">
-                <PhoneIcon className="h-5 w-5 text-accent" />
-                <span className="text-gray-700">
-                  Achiziții & Finanțări: 0711909111
-                </span>
-              </a>
-              <a href="tel:0724906906" className="flex items-center space-x-3">
-                <PhoneIcon className="h-5 w-5 text-accent" />
-                <span className="text-gray-700">Asigurări: 0724906906</span>
-              </a>
+              {footerPhoneNumbers.map(phone => (
+                <div key={phone.display} className="flex flex-col gap-1">
+                  <span className="text-gray-700">{phone.label}</span>
+                  <span className="flex items-center gap-3">
+                    <span className="text-gray-700">{phone.display}</span>
+                    <a
+                      href={phone.tel}
+                      aria-label={`Sună la ${phone.display}`}
+                      title={`Sună la ${phone.display}`}
+                      className="text-accent transition-colors hover:text-[#1e293b]"
+                    >
+                      <PhoneIcon className="h-5 w-5" />
+                    </a>
+                    <Link
+                      href={phone.whatsapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`WhatsApp ${phone.display}`}
+                      title={`WhatsApp ${phone.display}`}
+                      className="text-green-500 transition-colors hover:text-green-600"
+                    >
+                      <WhatsAppOutlined className="block text-[20px] leading-none" />
+                    </Link>
+                  </span>
+                </div>
+              ))}
               <a
                 href="mailto:contact@webinsurance.ro"
                 className="flex items-center space-x-3"

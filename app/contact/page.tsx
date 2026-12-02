@@ -1,3 +1,4 @@
+import { WhatsAppOutlined } from '@ant-design/icons';
 import {
   ChatBubbleLeftRightIcon,
   EnvelopeIcon,
@@ -5,8 +6,24 @@ import {
   PhoneIcon,
 } from '@heroicons/react/24/outline';
 import { Metadata } from 'next';
+import Link from 'next/link';
 
 import ContactForm from '@/components/contact/ContactForm';
+
+const CONTACT_PHONE_NUMBERS = [
+  {
+    label: 'Achiziții & Finanțări',
+    display: '0711909111',
+    tel: 'tel:0711909111',
+    whatsapp: 'https://wa.me/+40711909111',
+  },
+  {
+    label: 'Asigurări',
+    display: '0724906906',
+    tel: 'tel:0724906906',
+    whatsapp: 'https://wa.me/+40724906906',
+  },
+];
 
 type FaqItem = {
   question: string;
@@ -52,8 +69,7 @@ const WEBCAR_FAQS: FaqItem[] = [
   },
   {
     question: 'Pot refuza mașina dacă nu corespunde ofertei finale?',
-    answer:
-      'Da. Dacă mașina nu respectă oferta acceptată, o poți refuza.',
+    answer: 'Da. Dacă mașina nu respectă oferta acceptată, o poți refuza.',
   },
 ];
 
@@ -149,18 +165,36 @@ export default function ContactPage() {
                 <h3 className="text-sm sm:text-base font-semibold text-gray-900">
                   Telefon
                 </h3>
-                <a
-                  href="tel:0711909111"
-                  className="mt-1 block text-sm sm:text-base text-gray-600 hover:text-blue-500 transition-colors duration-200"
-                >
-                  Achiziții & Finanțări: 0711909111
-                </a>
-                <a
-                  href="tel:0724906906"
-                  className="mt-1 block text-sm sm:text-base text-gray-600 hover:text-blue-500 transition-colors duration-200"
-                >
-                  Asigurări: 0724906906
-                </a>
+                {CONTACT_PHONE_NUMBERS.map(phone => (
+                  <div key={phone.display} className="mt-1 flex flex-col gap-1">
+                    <span className="text-sm sm:text-base text-gray-600">
+                      {phone.label}
+                    </span>
+                    <span className="flex items-center gap-3">
+                      <span className="text-sm sm:text-base text-gray-600">
+                        {phone.display}
+                      </span>
+                      <a
+                        href={phone.tel}
+                        aria-label={`Sună la ${phone.display}`}
+                        title={`Sună la ${phone.display}`}
+                        className="text-primary transition-colors hover:text-blue-500"
+                      >
+                        <PhoneIcon className="h-5 w-5" />
+                      </a>
+                      <Link
+                        href={phone.whatsapp}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`WhatsApp ${phone.display}`}
+                        title={`WhatsApp ${phone.display}`}
+                        className="text-green-500 transition-colors hover:text-green-600"
+                      >
+                        <WhatsAppOutlined className="block text-[20px] leading-none" />
+                      </Link>
+                    </span>
+                  </div>
+                ))}
                 <p className="text-xs sm:text-sm text-gray-500">
                   Luni-Vineri, 9:00-18:00
                 </p>
