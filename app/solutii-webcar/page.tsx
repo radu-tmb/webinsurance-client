@@ -119,7 +119,7 @@ export default function WebcarSolutionsPage() {
       <section className="relative z-0 overflow-hidden bg-neutral px-4 pb-12 pt-12 text-[#1e293b] sm:px-6 sm:pb-16 sm:pt-16 lg:px-8 lg:pt-20">
         <div className="relative z-10 mx-auto max-w-4xl text-center">
           <p className="mb-6 inline-flex items-center rounded-full border border-[#1e293b] bg-white px-4 py-1.5 text-sm font-medium text-[#1e293b]">
-            WebInsurance.ro × WEBCAR.eu
+            WEBCAR.eu
           </p>
           <h1 className="mx-auto mb-6 max-w-3xl text-2xl font-bold leading-snug text-[#1e293b] sm:text-3xl md:text-4xl">
             <span className="sm:block">
@@ -155,7 +155,7 @@ export default function WebcarSolutionsPage() {
             </li>
             <li className="flex items-start gap-3">
               <ExclamationTriangleIcon className="mt-1 h-5 w-5 flex-shrink-0 text-accent" />
-              <span>Tu conduci, noi ne asigurăm să o conduci fără griji.</span>
+              <span>Tu conduci, noi te asigurăm să o conduci fără griji.</span>
             </li>
           </ul>
         </div>

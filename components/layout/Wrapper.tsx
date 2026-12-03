@@ -9,9 +9,7 @@ const Wrapper: React.FC<WrapperProps> = ({ children }) => {
   return (
     <>
       <Header />
-      <div className="bg-neutral pt-28 lg:pt-32 relative">
-        {children}
-      </div>
+      <div className="bg-neutral pt-16 relative">{children}</div>
       <Footer />
       <CookieConsent />
     </>

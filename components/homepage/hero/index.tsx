@@ -9,7 +9,7 @@ const HeroSection = () => {
         <div className="space-y-4 text-center sm:space-y-6">
           <div className="mx-auto mb-4 max-w-4xl sm:mb-6">
             <h1 className="mb-4 text-2xl font-bold leading-tight text-[#1e293b] sm:mb-6 sm:text-3xl md:text-4xl lg:text-5xl">
-              Asigurări online, Import Auto şi Finanţare
+              Asigurări online
             </h1>
 
             <p className="text-sm font-medium text-accent sm:text-base md:text-lg">
@@ -32,7 +32,15 @@ const HeroSection = () => {
                 ctaText="Calculează"
               />
             </div>
+          </div>
 
+          <div className="py-4">
+            <h1 className="text-2xl font-bold leading-tight text-[#1e293b] sm:text-3xl md:text-4xl lg:text-5xl">
+              Import Auto şi Finanţare
+            </h1>
+          </div>
+
+          <div className="mx-auto max-w-5xl space-y-2 sm:space-y-3">
             <HeroCard
               href="/solutii-webcar"
               title="Import Auto"

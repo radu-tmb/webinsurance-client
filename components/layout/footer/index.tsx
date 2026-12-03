@@ -20,16 +20,16 @@ import CarIcon from '@/components/icons/CarIcon';
 
 const footerPhoneNumbers = [
   {
-    label: 'Achiziții & Finanțări',
-    display: '0711909111',
-    tel: 'tel:0711909111',
-    whatsapp: 'https://wa.me/+40711909111',
-  },
-  {
     label: 'Asigurări',
     display: '0724906906',
     tel: 'tel:0724906906',
     whatsapp: 'https://wa.me/+40724906906',
+  },
+  {
+    label: 'Achiziții & Finanțări WEBCAR',
+    display: '0711909111',
+    tel: 'tel:0711909111',
+    whatsapp: 'https://wa.me/+40711909111',
   },
 ];
 
@@ -46,11 +46,6 @@ const Footer = () => {
         name: 'ASISTENȚĂ RUTIERĂ',
         href: '/asigurare-asistenta-rutiera',
         icon: LifebuoyIcon,
-      },
-      {
-        name: 'Import Auto WEBCAR.eu',
-        href: '/solutii-webcar',
-        icon: CarIcon,
       },
       {
         name: 'CĂLĂTORIE',
@@ -116,38 +111,7 @@ const Footer = () => {
     <footer className="border-t border-gray-200 bg-neutral text-[#1e293b]">
       <div className="max-w-7xl mx-auto py-12 px-4 overflow-hidden sm:px-6 lg:px-8">
         {/* Main Footer Content */}
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 mb-8">
-          {/* Company Info */}
-          <div className="lg:col-span-1">
-            <div className="mb-4">
-              <Image
-                src="/images/logo-webinsurance.svg"
-                alt="webinsurance.ro"
-                width={543}
-                height={96}
-                className="h-auto w-48"
-                unoptimized
-              />
-              <p className="mt-3 text-sm text-gray-600">
-                Asigurări rapide. Import Auto. Garanție și Finanțare.
-              </p>
-            </div>
-            <p className="text-gray-700 mb-6 leading-relaxed font-semibold">
-              WebInsurance.ro × WEBCAR.eu
-            </p>
-
-            <p className="text-gray-700 mb-6 leading-relaxed">
-              Cumperi o mașină sigură din Europa și asigurările făcute pe loc.
-              (RCA, CASCO, TRAVEL).
-            </p>
-
-            <p className="text-gray-700 mb-6 leading-relaxed">
-              Te ajutăm de la început până la sfârșit. Tu doar îți alegi mașina,
-              iar noi o protejăm imediat, totul rapid, în siguranță și
-              transparent.
-            </p>
-          </div>
-
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
           {/* Services */}
           <div className="lg:col-span-1">
             <h3 className="text-lg font-semibold text-[#1e293b] mb-4">

@@ -12,16 +12,16 @@ import ContactForm from '@/components/contact/ContactForm';
 
 const CONTACT_PHONE_NUMBERS = [
   {
-    label: 'Achiziții & Finanțări',
-    display: '0711909111',
-    tel: 'tel:0711909111',
-    whatsapp: 'https://wa.me/+40711909111',
-  },
-  {
     label: 'Asigurări',
     display: '0724906906',
     tel: 'tel:0724906906',
     whatsapp: 'https://wa.me/+40724906906',
+  },
+  {
+    label: 'Import Auto şi Finanţare WEBCAR',
+    display: '0711909111',
+    tel: 'tel:0711909111',
+    whatsapp: 'https://wa.me/+40711909111',
   },
 ];
 
