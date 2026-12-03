@@ -1,5 +1,11 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  // The shared `forms-antd` package carries `dark:` variants. Tailwind's
+  // default `darkMode: 'media'` would make them follow the visitor's operating
+  // system, switching this site's forms to a dark palette that the rest of the
+  // site does not have. Pinning to 'class' keeps them inert until this brand
+  // opts in by putting a `dark` class on <html>.
+  darkMode: 'class',
   content: [
     './pages/**/*.{js,ts,jsx,tsx,mdx}',
     './components/**/*.{js,ts,jsx,tsx,mdx}',
