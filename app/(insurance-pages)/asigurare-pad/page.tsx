@@ -1,9 +1,9 @@
+import { PadWizard as PADWizard } from '@e30alex/insuretech-insurance-forms-antd';
 import { Metadata } from 'next';
 
 import AccountBenefits from '@/components/AccountBenefits';
 import InfoBanner from '@/components/InfoBanner';
 import PageHeader from '@/components/layout/PageHeader';
-import { PadWizard as PADWizard } from '@e30alex/insuretech-insurance-forms-antd';
 
 export const metadata: Metadata = {
   title: 'Asigurare pentru LOCUINȚĂ online - WebInsurance',
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description:
       'Încheie asigurarea PAD pentru proprietatea ta. Proces rapid, prețuri competitive și documente livrate pe email. Protecție completă pentru proprietăți.',
     type: 'website',
-    url: 'https://Asig24.ro/asigurare-pad',
+    url: 'https://webinsurance.ro/asigurare-pad',
   },
 };
 

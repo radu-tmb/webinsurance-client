@@ -177,7 +177,7 @@ const Footer = () => {
           <div className="lg:col-span-1">
             <div>
               <h4 className="text-lg font-semibold text-[#1e293b] mb-4">
-                &nbsp;
+                Urmărește-ne
               </h4>
               <div className="flex space-x-4 mb-6">
                 {navigation.social.map(item => (

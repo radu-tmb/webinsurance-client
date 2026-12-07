@@ -1,10 +1,9 @@
+import { LoginForm } from '@e30alex/insuretech-insurance-forms-antd';
 import {
   EnvelopeIcon,
   ShieldCheckIcon,
   UserIcon,
 } from '@heroicons/react/24/outline';
-
-import { LoginForm } from '@e30alex/insuretech-insurance-forms-antd';
 
 export default function LoginPage() {
   return (
@@ -33,7 +32,7 @@ export default function LoginPage() {
                   Bine ai revenit!
                 </h1>
                 <p className="text-xl text-gray-600 leading-relaxed">
-                  Conectează-te la contul tău Asig24 pentru a accesa toate
+                  Conectează-te la contul tău WebInsurance pentru a accesa toate
                   serviciile noastre de asigurări și să gestionezi polițele
                   tale.
                 </p>

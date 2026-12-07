@@ -96,10 +96,10 @@ const FaqColumn = ({ title, items }: { title: string; items: FaqItem[] }) => {
 export const metadata: Metadata = {
   title: 'Contact - WebInsurance',
   description:
-    'Contactează echipa Asig24 pentru asistență și suport. Suntem aici să te ajutăm cu toate întrebările tale despre asigurări.',
+    'Contactează echipa WebInsurance pentru asistență și suport. Suntem aici să te ajutăm cu toate întrebările tale despre asigurări.',
   openGraph: {
-    title: 'Contactează-ne - Asig24',
-    description: 'Suport și asistență pentru asigurări cu Asig24.',
+    title: 'Contactează-ne - WebInsurance',
+    description: 'Suport și asistență pentru asigurări cu WebInsurance.',
   },
 };
 

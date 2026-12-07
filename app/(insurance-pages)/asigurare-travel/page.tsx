@@ -1,24 +1,22 @@
+import { TravelWizard } from '@e30alex/insuretech-insurance-forms-antd';
 import { Metadata } from 'next';
 
 import AccountBenefits from '@/components/AccountBenefits';
 import InfoBanner from '@/components/InfoBanner';
 import PageHeader from '@/components/layout/PageHeader';
-import { TravelWizard } from '@e30alex/insuretech-insurance-forms-antd';
 
 export const metadata: Metadata = {
-  title:
-    'Asigurare de CĂLĂTORIE online - WebInsurance',
+  title: 'Asigurare de CĂLĂTORIE online - WebInsurance',
   description:
     'Încheie online asigurarea medicală pentru călătorie. Protecție completă în străinătate, proces rapid și documentele livrate pe email. Începe acum!',
   keywords:
     'asigurare travel, asigurare calatorie, asigurare medicala, asigurare online',
   openGraph: {
-    title:
-      'Asigurare de CĂLĂTORIE online - WebInsurance',
+    title: 'Asigurare de CĂLĂTORIE online - WebInsurance',
     description:
       'Încheie online asigurarea medicală pentru călătorie. Protecție completă în străinătate, proces rapid și documentele livrate pe email. Începe acum!',
     type: 'website',
-    url: 'https://Asig24.ro/asigurare-travel',
+    url: 'https://webinsurance.ro/asigurare-travel',
   },
 };
 

@@ -155,7 +155,7 @@ export default function WebcarSolutionsPage() {
             </li>
             <li className="flex items-start gap-3">
               <ExclamationTriangleIcon className="mt-1 h-5 w-5 flex-shrink-0 text-accent" />
-              <span>Tu conduci, noi te asigurăm să o conduci fără griji.</span>
+              <span>Tu conduci, noi te asigurăm să conduci fără griji.</span>
             </li>
           </ul>
         </div>

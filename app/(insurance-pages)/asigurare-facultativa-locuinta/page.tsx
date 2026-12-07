@@ -1,24 +1,22 @@
+import { HouseWizard as HouseOptionalWizard } from '@e30alex/insuretech-insurance-forms-antd';
 import { Metadata } from 'next';
 
 import AccountBenefits from '@/components/AccountBenefits';
 import InfoBanner from '@/components/InfoBanner';
 import PageHeader from '@/components/layout/PageHeader';
-import { HouseWizard as HouseOptionalWizard } from '@e30alex/insuretech-insurance-forms-antd';
 
 export const metadata: Metadata = {
-  title:
-    'Asigurare facultativă locuință online - WebInsurance',
+  title: 'Asigurare facultativă locuință online - WebInsurance',
   description:
-    'Protejează-ți locuința cu asigurare facultativă online. Încheie rapid și simplu polița pe Asig24.ro și primește documentele direct pe email.',
+    'Protejează-ți locuința cu asigurare facultativă online. Încheie rapid și simplu polița pe WebInsurance.ro și primește documentele direct pe email.',
   keywords:
     'asigurare facultativă locuință, asigurare locuință online, poliță locuință, asigurare online',
   openGraph: {
-    title:
-      'Asigurare facultativă locuință online - WebInsurance',
+    title: 'Asigurare facultativă locuință online - WebInsurance',
     description:
-      'Protejează-ți locuința cu asigurare facultativă online. Încheie rapid și simplu polița pe Asig24.ro și primește documentele direct pe email.',
+      'Protejează-ți locuința cu asigurare facultativă online. Încheie rapid și simplu polița pe WebInsurance.ro și primește documentele direct pe email.',
     type: 'website',
-    url: 'https://Asig24.ro/asigurare-facultativa-locuinta',
+    url: 'https://webinsurance.ro/asigurare-facultativa-locuinta',
   },
 };
 

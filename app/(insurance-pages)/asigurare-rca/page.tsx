@@ -1,9 +1,9 @@
+import { RcaWizard } from '@e30alex/insuretech-insurance-forms-antd';
 import { Metadata } from 'next';
 
 import AccountBenefits from '@/components/AccountBenefits';
 import InfoBanner from '@/components/InfoBanner';
 import PageHeader from '@/components/layout/PageHeader';
-import { RcaWizard } from '@e30alex/insuretech-insurance-forms-antd';
 
 export const metadata: Metadata = {
   title: 'Asigurare RCA - WebInsurance',
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description:
       'Asigurare RCA obligatorie pentru vehicule. Proces rapid și prețuri competitive.',
     type: 'website',
-    url: 'https://Asig24.ro/asigurare-rca',
+    url: 'https://webinsurance.ro/asigurare-rca',
   },
 };
 

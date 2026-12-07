@@ -36,7 +36,7 @@ const HeroSection = () => {
 
           <div className="py-4">
             <h1 className="text-2xl font-bold leading-tight text-[#1e293b] sm:text-3xl md:text-4xl lg:text-5xl">
-              Import Auto şi Finanţare
+              Partener oficial pentru Import Auto şi Finanţare
             </h1>
           </div>
 
