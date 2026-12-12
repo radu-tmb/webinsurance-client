@@ -143,12 +143,15 @@ export default function CookiesPolicyPage() {
                   Cookie-urile tehnice sunt strict necesare pentru ca site-ul
                   nostru să funcționeze corect. Acestea se folosesc pentru a
                   ține minte câmpurile pe care le completați într-un formular.
-                  Aceste cookie-uri nu pot fi dezactivate. Dacă veți continua,
-                  sunteți de acord cu acestea.
+                  Aceste cookie-uri nu pot fi dezactivate și, fiind strict
+                  necesare pentru furnizarea serviciului pe care îl soliciți,
+                  nu necesită consimțământul tău.
                 </p>
 
                 <p className="text-gray-700 leading-relaxed">
-                  Puteți modifica setările oricand în funcție de browserul dvs.
+                  Îți poți gestiona opțiunile pentru celelalte
+                  categorii din „Preferințe cookie-uri”, în subsolul paginii,
+                  sau din setările browserului.
                 </p>
               </div>
 
@@ -262,37 +265,64 @@ export default function CookiesPolicyPage() {
                   descrierea unor Cookie-uri folosite pe acest website:
                 </p>
 
-                <div className="space-y-4">
-                  <div>
-                    <strong className="text-gray-900">
-                      1. Cookie-uri first party, setate de website
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Cookie-uri setate direct de către site-ul nostru pentru
-                      funcționalități de bază.
-                    </p>
-                  </div>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left text-sm">
+                    <thead>
+                      <tr className="border-b border-gray-300 text-gray-900">
+                        <th className="py-2 pr-4 font-semibold">Nume</th>
+                        <th className="py-2 pr-4 font-semibold">Tip</th>
+                        <th className="py-2 pr-4 font-semibold">Scop</th>
+                        <th className="py-2 font-semibold">Durată</th>
+                      </tr>
+                    </thead>
 
-                  <div>
-                    <strong className="text-gray-900">
-                      2. Cookie-uri third party, setate de Google Analytics și
-                      de pluginul cookiebar
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      __utma, __utmb, __utmc, __utmt, __utmz – pentru preluare
-                      date pur statistice, fără caracter personal
-                    </p>
-                    <p className="text-gray-700 mt-1">
-                      Cb-enabled – setat de modulul cookiebar (pentru afișarea
-                      disclaimer)
-                    </p>
-                  </div>
+                    <tbody className="text-gray-700">
+                      <tr className="border-b border-gray-200">
+                        <td className="py-2 pr-4 font-mono text-xs">
+                          access_token
+                        </td>
+                        <td className="py-2 pr-4">First party, necesar</td>
+                        <td className="py-2 pr-4">
+                          Te menține autentificat în contul tău
+                        </td>
+                        <td className="py-2">7 zile</td>
+                      </tr>
+
+                      <tr className="border-b border-gray-200">
+                        <td className="py-2 pr-4 font-mono text-xs">
+                          pending_token
+                        </td>
+                        <td className="py-2 pr-4">First party, necesar</td>
+                        <td className="py-2 pr-4">
+                          Finalizarea autentificării în doi pași și resetarea
+                          parolei
+                        </td>
+                        <td className="py-2">7 zile</td>
+                      </tr>
+
+                      <tr>
+                        <td className="py-2 pr-4 font-mono text-xs">
+                          webinsurance-cookie-consent
+                        </td>
+                        <td className="py-2 pr-4">
+                          First party, necesar (stocare locală)
+                        </td>
+                        <td className="py-2 pr-4">
+                          Reține chiar opțiunea ta privind cookie-urile, ca să
+                          nu fii întrebat la fiecare pagină
+                        </td>
+                        <td className="py-2">6 luni</td>
+                      </tr>
+                    </tbody>
+                  </table>
                 </div>
 
                 <p className="text-gray-700 leading-relaxed mt-4">
-                  Dintre toate cookie-urile mentionate mai sus, __utmc si
-                  language sunt cookie-uri de sesiune, astfel ele se sterg la
-                  închiderea browser-ului.
+                  În acest moment site-ul <strong>nu încarcă</strong>{' '}
+                  instrumente de analiză sau de publicitate și nu plasează
+                  cookie-uri de la terți. Dacă vom adăuga astfel de instrumente,
+                  ele vor fi încărcate numai după ce îți dai acordul pentru
+                  categoria respectivă, iar tabelul de mai sus va fi actualizat.
                 </p>
               </div>
 
@@ -319,16 +349,27 @@ export default function CookiesPolicyPage() {
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Dacă veți continua, sunteți de acord cu acestea. Puteți
-                  modifica setările oricând în funcție de browserul
-                  dumneavoastră.
+                  Cookie-urile strict necesare sunt plasate fără consimțământ,
+                  pentru că fără ele site-ul nu poate funcționa. Pentru orice
+                  altă categorie îți cerem acordul printr-un banner, la prima
+                  vizită. Până când alegi, nu plasăm cookie-uri de analiză sau
+                  de marketing, iar refuzul este la fel de simplu ca acceptarea.
+                </p>
+
+                <p className="text-gray-700 leading-relaxed mb-4">
+                  Îți poți retrage sau modifica acordul oricând, fără să îți
+                  afecteze accesul la site, din linkul{' '}
+                  <strong>„Preferințe cookie-uri”</strong> aflat în subsolul
+                  fiecărei pagini. Alegerea ta este păstrată 6 luni, după care
+                  te vom întreba din nou.
                 </p>
 
                 <p className="text-gray-700 leading-relaxed font-medium">
-                  Navigarea pe site-ul nostru este posibilă doar cu acceptarea
-                  “Politicii de confidențialitate si prelucrare a datelor cu
-                  caracter personal”, “Politicii de cookies” și a “Termenilor și
-                  condițiilor”.
+                  Poți folosi site-ul și dacă refuzi cookie-urile opționale.
+                  Pentru emiterea unei polițe îți sunt necesare acceptarea
+                  „Termenilor și condițiilor” și luarea la cunoștință a
+                  „Politicii de confidențialitate și prelucrare a datelor cu
+                  caracter personal”.
                 </p>
               </div>
             </div>

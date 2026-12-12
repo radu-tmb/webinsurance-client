@@ -14,6 +14,8 @@ import {
 } from '@heroicons/react/24/outline';
 import Image from 'next/image';
 import Link from 'next/link';
+
+import CookiePreferencesButton from '@/components/layout/CookiePreferencesButton';
 import React from 'react';
 
 import CarIcon from '@/components/icons/CarIcon';
@@ -170,6 +172,7 @@ const Footer = () => {
               >
                 Politica de utilizare a cookie-urilor
               </Link>
+              <CookiePreferencesButton className="block text-left text-gray-700 hover:text-accent transition-colors duration-200" />
             </div>
           </div>
 
