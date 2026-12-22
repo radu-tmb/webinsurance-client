@@ -36,12 +36,6 @@ export const metadata: Metadata = {
 
 const ACCOUNT_BENEFITS = [
   {
-    title: 'Bonusuri',
-    description:
-      'Fiecare poliță cumpărată prin WebInsurance sau WEBCAR îți aduce bonusuri sau beneficii la următoarele asigurări.',
-    icon: GiftIcon,
-  },
-  {
     title: 'Asigurări rapide, online',
     description: 'Găsești și cumperi asigurări rapid, direct de pe internet.',
     icon: BoltIcon,
@@ -223,7 +217,7 @@ export default function WebcarSolutionsPage() {
             <div className="mt-4 mx-auto h-[3px] w-12 bg-accent" />
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6 mb-10 sm:mb-14">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 mb-10 sm:mb-14">
             {ACCOUNT_BENEFITS.map(item => {
               const Icon = item.icon;
               return (
