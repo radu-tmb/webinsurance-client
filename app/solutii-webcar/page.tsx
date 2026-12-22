@@ -36,9 +36,9 @@ export const metadata: Metadata = {
 
 const ACCOUNT_BENEFITS = [
   {
-    title: 'Reduceri și Bonusuri',
+    title: 'Bonusuri',
     description:
-      'Primești bonusuri pe WEBCAR pentru orice asigurare pe care o cumperi de la WebInsurance.',
+      'Fiecare poliță cumpărată prin WebInsurance sau WEBCAR îți aduce bonusuri sau beneficii la următoarele asigurări.',
     icon: GiftIcon,
   },
   {
