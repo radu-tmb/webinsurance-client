@@ -1,3 +1,4 @@
+import { WhatsAppOutlined } from '@ant-design/icons';
 import {
   ChatBubbleLeftRightIcon,
   EnvelopeIcon,
@@ -5,16 +6,100 @@ import {
   PhoneIcon,
 } from '@heroicons/react/24/outline';
 import { Metadata } from 'next';
+import Link from 'next/link';
 
 import ContactForm from '@/components/contact/ContactForm';
 
+const CONTACT_PHONE_NUMBERS = [
+  {
+    label: 'Asigurări',
+    display: '0724906906',
+    tel: 'tel:0724906906',
+    whatsapp: 'https://wa.me/+40724906906',
+  },
+  {
+    label: 'Import Auto şi Finanţare WEBCAR',
+    display: '0711909111',
+    tel: 'tel:0711909111',
+    whatsapp: 'https://wa.me/+40711909111',
+  },
+];
+
+type FaqItem = {
+  question: string;
+  answer: string;
+};
+
+const WEBINSURANCE_FAQS: FaqItem[] = [
+  {
+    question: 'Cum închei o poliță?',
+    answer:
+      'Poți încheia o poliță direct pe platformă, urmând pașii din procesul de achiziție.',
+  },
+  {
+    question: 'Cum descarc polița?',
+    answer:
+      'După plată, polița apare în secțiunea „Polițele mele”, de unde o poți descărca oricând.',
+  },
+  {
+    question: 'Ce metode de plată sunt disponibile?',
+    answer: 'Plata se face online, cu cardul, rapid și în siguranță.',
+  },
+  {
+    question: 'Cum reînnoiesc o poliță?',
+    answer: 'Reînnoirea se face din contul tău, în câteva clicuri.',
+  },
+];
+
+const WEBCAR_FAQS: FaqItem[] = [
+  {
+    question: 'Care sunt pașii pentru achiziția unei mașini?',
+    answer:
+      'Completezi cererea, primești oferta, confirmi achiziția, iar WEBCAR se ocupă de verificare, acte și livrare.',
+  },
+  {
+    question: 'Ce înseamnă o mașină „la cheie”?',
+    answer:
+      'Mașina este livrată pregătită pentru utilizare: verificată, cu acte în regulă și gata de înmatriculare.',
+  },
+  {
+    question: 'Vă ocupați de transport și înmatriculare?',
+    answer:
+      'Da. WEBCAR poate gestiona transportul, înmatricularea și toate formalitățile necesare.',
+  },
+  {
+    question: 'Pot refuza mașina dacă nu corespunde ofertei finale?',
+    answer: 'Da. Dacă mașina nu respectă oferta acceptată, o poți refuza.',
+  },
+];
+
+const FaqColumn = ({ title, items }: { title: string; items: FaqItem[] }) => {
+  return (
+    <div>
+      <h3 className="text-base sm:text-lg font-bold text-gray-900 mb-5">
+        {title}
+      </h3>
+      <div className="space-y-5">
+        {items.map(item => (
+          <div key={item.question}>
+            <h4 className="text-sm sm:text-base font-semibold text-gray-900 mb-2">
+              {item.question}
+            </h4>
+            <p className="text-sm text-gray-600">{item.answer}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
 export const metadata: Metadata = {
-  title: 'Contactează-ne - Asig24 | Suport și asistență',
+  title: 'Contact - WebInsurance',
   description:
-    'Contactează echipa Asig24 pentru asistență și suport. Suntem aici să te ajutăm cu toate întrebările tale despre asigurări.',
+    'Contactează echipa WebInsurance pentru asistență și suport. Suntem aici să te ajutăm cu toate întrebările tale despre asigurări.',
   openGraph: {
-    title: 'Contactează-ne - Asig24',
-    description: 'Suport și asistență pentru asigurări cu Asig24.',
+    title: 'Contactează-ne - WebInsurance',
+    description: 'Suport și asistență pentru asigurări cu WebInsurance.',
   },
 };
 
@@ -25,18 +110,19 @@ export default function ContactPage() {
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6">
           <div className="flex items-center space-x-3 sm:space-x-4">
             <div>
-              <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-xl sm:rounded-2xl flex items-center justify-center">
+              <div className="w-12 h-12 sm:w-16 sm:h-16 bg-primary rounded-xl sm:rounded-2xl flex items-center justify-center">
                 <ChatBubbleLeftRightIcon className="w-6 h-6 sm:w-8 sm:h-8 text-white" />
               </div>
             </div>
 
             <div className="flex-grow-0">
               <h1 className="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-900 mb-1">
-                Contactează-ne
+                Contact
               </h1>
               <p className="text-gray-600 text-sm sm:text-base">
-                Suntem aici pentru a răspunde întrebărilor tale sau pentru a-ți
-                oferi informații suplimentare despre serviciile noastre.
+                Ai nevoie de informații rapid? Sună-ne direct, trimite-ne un
+                mesaj pe WhatsApp sau folosește formularul și îți vom răspunde
+                în cel mai scurt timp.
               </p>
             </div>
           </div>
@@ -60,10 +146,10 @@ export default function ContactPage() {
                   Email
                 </h3>
                 <a
-                  href="mailto:contact@asig24.ro"
+                  href="mailto:contact@webinsurance.ro"
                   className="mt-1 text-sm sm:text-base text-blue-700 hover:text-blue-400 transition-colors duration-200"
                 >
-                  contact@asig24.ro
+                  contact@webinsurance.ro
                 </a>
                 <p className="text-xs sm:text-sm text-gray-500">
                   Răspundem în maxim 24 de ore
@@ -72,19 +158,43 @@ export default function ContactPage() {
             </div>
 
             <div className="flex items-start space-x-3 sm:space-x-4">
-              <div className="w-10 h-10 sm:w-12 sm:h-12 bg-green-100 rounded-lg sm:rounded-xl flex items-center justify-center flex-shrink-0">
-                <PhoneIcon className="w-5 h-5 sm:w-6 sm:h-6 text-green-600" />
+              <div className="w-10 h-10 sm:w-12 sm:h-12 bg-primary-100 rounded-lg sm:rounded-xl flex items-center justify-center flex-shrink-0">
+                <PhoneIcon className="w-5 h-5 sm:w-6 sm:h-6 text-primary" />
               </div>
               <div>
                 <h3 className="text-sm sm:text-base font-semibold text-gray-900">
                   Telefon
                 </h3>
-                <a
-                  href="tel:+40741055712"
-                  className="mt-1 text-sm sm:text-base text-gray-600 hover:text-blue-500 transition-colors duration-200"
-                >
-                  0741 055 712
-                </a>
+                {CONTACT_PHONE_NUMBERS.map(phone => (
+                  <div key={phone.display} className="mt-1 flex flex-col gap-1">
+                    <span className="text-sm sm:text-base text-gray-600">
+                      {phone.label}
+                    </span>
+                    <span className="flex items-center gap-3">
+                      <span className="text-sm sm:text-base text-gray-600">
+                        {phone.display}
+                      </span>
+                      <a
+                        href={phone.tel}
+                        aria-label={`Sună la ${phone.display}`}
+                        title={`Sună la ${phone.display}`}
+                        className="text-primary transition-colors hover:text-blue-500"
+                      >
+                        <PhoneIcon className="h-5 w-5" />
+                      </a>
+                      <Link
+                        href={phone.whatsapp}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`WhatsApp ${phone.display}`}
+                        title={`WhatsApp ${phone.display}`}
+                        className="text-green-500 transition-colors hover:text-green-600"
+                      >
+                        <WhatsAppOutlined className="block text-[20px] leading-none" />
+                      </Link>
+                    </span>
+                  </div>
+                ))}
                 <p className="text-xs sm:text-sm text-gray-500">
                   Luni-Vineri, 9:00-18:00
                 </p>
@@ -92,8 +202,8 @@ export default function ContactPage() {
             </div>
 
             <div className="flex items-start space-x-3 sm:space-x-4">
-              <div className="w-10 h-10 sm:w-12 sm:h-12 bg-purple-100 rounded-lg sm:rounded-xl flex items-center justify-center flex-shrink-0">
-                <MapPinIcon className="w-5 h-5 sm:w-6 sm:h-6 text-purple-600" />
+              <div className="w-10 h-10 sm:w-12 sm:h-12 bg-accent/20 rounded-lg sm:rounded-xl flex items-center justify-center flex-shrink-0">
+                <MapPinIcon className="w-5 h-5 sm:w-6 sm:h-6 text-accent-dark" />
               </div>
               <div>
                 <h3 className="text-sm sm:text-base font-semibold text-gray-900">
@@ -135,7 +245,7 @@ export default function ContactPage() {
                 href="https://instagram.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 bg-pink-100 hover:bg-pink-200 text-pink-600 rounded-lg flex items-center justify-center transition-all duration-200"
+                className="w-10 h-10 bg-accent/20 hover:bg-accent/30 text-accent-dark rounded-lg flex items-center justify-center transition-all duration-200"
                 aria-label="Instagram"
               >
                 <svg
@@ -178,45 +288,10 @@ export default function ContactPage() {
             Întrebări frecvente
           </h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div>
-              <h3 className="text-sm sm:text-base font-semibold text-gray-900 mb-2">
-                Cum pot încheia o poliță?
-              </h3>
-              <p className="text-sm text-gray-600">
-                Poți încheia o poliță direct pe platforma noastră, urmând pașii
-                simpli din procesul de achiziție.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-sm sm:text-base font-semibold text-gray-900 mb-2">
-                Care sunt metodele de plată?
-              </h3>
-              <p className="text-sm text-gray-600">
-                Plățile se efectuează doar online, cu cardul bancar, rapid,
-                simplu și în siguranță maximă.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-sm sm:text-base font-semibold text-gray-900 mb-2">
-                Cum pot descărca polița?
-              </h3>
-              <p className="text-sm text-gray-600">
-                După plată, polița va fi disponibilă pentru descărcare în
-                secțiunea &ldquo;Polițele mele&rdquo;.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-sm sm:text-base font-semibold text-gray-900 mb-2">
-                Cum pot reînnoi o poliță?
-              </h3>
-              <p className="text-sm text-gray-600">
-                Poți reînnoi polița direct din contul tău, cu doar câteva
-                clicuri.
-              </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 lg:gap-16">
+            <FaqColumn title="Despre WebInsurance" items={WEBINSURANCE_FAQS} />
+            <div className="md:border-l md:border-gray-200 md:pl-10 lg:pl-16">
+              <FaqColumn title="Despre WEBCAR" items={WEBCAR_FAQS} />
             </div>
           </div>
         </div>

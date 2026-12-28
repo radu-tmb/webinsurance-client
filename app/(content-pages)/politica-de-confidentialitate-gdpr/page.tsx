@@ -4,17 +4,17 @@ import { Metadata } from 'next';
 import PageHeader from '@/components/layout/PageHeader';
 
 export const metadata: Metadata = {
-  title: 'Politica de confidențialitate GDPR - Asig24 | Asigurări online',
+  title: 'Politica de confidențialitate GDPR - WebInsurance | Asigurări online',
   description:
     'Politica de confidențialitate și prelucrare a datelor cu caracter personal conform GDPR. Informații despre protecția datelor personale.',
   keywords:
     'GDPR, confidențialitate, date personale, protecție date, asigurări online',
   openGraph: {
-    title: 'Politica de confidențialitate GDPR - Asig24',
+    title: 'Politica de confidențialitate GDPR - WebInsurance',
     description:
       'Politica de confidențialitate și prelucrare a datelor cu caracter personal conform GDPR.',
     type: 'website',
-    url: 'https://Asig24.ro/politica-de-confidentialitate-gdpr',
+    url: 'https://webinsurance.ro/politica-de-confidentialitate-gdpr',
   },
 };
 
@@ -40,23 +40,32 @@ export default function GRPRPrivacyPolicyPage() {
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  PERDE P. CARMEN-ELIZA – INTERMEDIAR IN ASIGURARI, proprietar
-                  al website-ului asig24.ro, înregistrată la Registrul
-                  Comerțului sub C.I.F. 47728745, având sediul pe Str. Buzau,
-                  nr. 14, Cluj-Napoca, Cluj, 400294, tel. 0741 055 712, email
-                  contact@asig24.ro, reprezentata de Perde P. Carmen-Eliza
-                  înregistrat în Registrul Intermediarilor în Asigurări și/sau
-                  Reasigurări sub numărul RAF94329 ca asistent în brokeraj al
-                  INTER Broker de Asigurare S.R.L., număr înregistrare Registrul
-                  Brokerilor RBK-690, reprezentata legal prin Dna. Perde P.
-                  Carmen-Eliza în vederea prestării serviciilor de asistent în
-                  brokeraj și a prestării serviciilor de intermediere și vânzare
-                  a altor produse conexe (roviniete, asistență rutieră etc),
-                  colectează și prelucrează datele personale în conformitate cu
-                  prevederile legale în materie de prelucrare a datelor cu
-                  caracter personal. Rolul prezentei informări este de a explica
-                  modul în care datele dumneavoastră personale sunt utilizate și
-                  scopul în care acestea sunt folosite.
+                  GALMAXAS SRL, proprietar al website-ului webinsurance.ro,
+                  înregistrată la Registrul Comerțului sub C.I.F. 38759521,
+                  având sediul pe Str. Sub Cetate, nr. 15A, Floresti, Cluj, tel.
+                  <a href="tel:0724906906" className="text-primary-600">
+                    0724906906
+                  </a>
+                  , email{' '}
+                  <a
+                    href="mailto:contact@webinsurance.ro"
+                    className="text-primary-600"
+                  >
+                    contact@webinsurance.ro
+                  </a>
+                  , reprezentata de Gal Horea Mihai înregistrat în Registrul
+                  Intermediarilor în Asigurări și/sau Reasigurări sub numărul
+                  RAF43176 ca asistent în brokeraj al Inter Broker de Asigurare
+                  SRL, număr înregistrare Registrul Brokerilor RBK-690,
+                  reprezentata legal prin Gal Horea Mihai în vederea prestării
+                  serviciilor de asistent în brokeraj și a prestării serviciilor
+                  de intermediere și vânzare a altor produse conexe (roviniete,
+                  asistență rutieră etc), colectează și prelucrează datele
+                  personale în conformitate cu prevederile legale în materie de
+                  prelucrare a datelor cu caracter personal. Rolul prezentei
+                  informări este de a explica modul în care datele dumneavoastră
+                  personale sunt utilizate și scopul în care acestea sunt
+                  folosite.
                 </p>
               </div>
 
@@ -67,13 +76,12 @@ export default function GRPRPrivacyPolicyPage() {
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed">
-                  PERDE P. CARMEN-ELIZA – INTERMEDIAR IN ASIGURARI în calitate
-                  de operator autorizat de date personale apreciază vizita
-                  dumneavoastră pe site-ul www.asig24.ro și interesul fată de
-                  serviciile și produsele oferite. Protecția datelor
-                  dumneavoastră cu caracter personal („datele dumneavoastră”)
-                  este importantă pentru noi și dorim să vă simțiți în siguranță
-                  vizitând site-ul nostru.{' '}
+                  GALMAXAS SRL în calitate de operator autorizat de date
+                  personale apreciază vizita dumneavoastră pe site-ul
+                  webinsurance.ro și interesul fată de serviciile și produsele
+                  oferite. Protecția datelor dumneavoastră cu caracter personal
+                  („datele dumneavoastră”) este importantă pentru noi și dorim
+                  să vă simțiți în siguranță vizitând site-ul nostru.
                 </p>
               </div>
 
@@ -84,9 +92,9 @@ export default function GRPRPrivacyPolicyPage() {
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Când vizitați site-ul asig24.ro, serverul dedicat acestui site
-                  înregistrează automat detalii despre vizita dumneavoastră
-                  incluzând:
+                  Când vizitați site-ul webinsurance.ro, serverul dedicat
+                  acestui site înregistrează automat detalii despre vizita
+                  dumneavoastră incluzând:
                 </p>
 
                 <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4">
@@ -120,7 +128,7 @@ export default function GRPRPrivacyPolicyPage() {
                     </strong>
                     <p className="text-gray-700 mt-1">
                       Nume, prenume, adresă, varstă, data nașterii, sex,
-                      telefon, e-mail, CNP, permis conducere, pasaport,
+                      telefon, e-mail, CNP, permis conducere, CI, pasaport,
                       naționalitate, semnatură olografă și semnatură în format
                       digital.
                     </p>
@@ -199,15 +207,14 @@ export default function GRPRPrivacyPolicyPage() {
               </div>
 
               {/* Purpose of Data Processing */}
-              <div className="bg-indigo-50 rounded-lg p-6 mb-8 border-l-4 border-indigo-500">
+              <div className="bg-blue-50 rounded-lg p-6 mb-8 border-l-4 border-blue-500">
                 <h2 className="text-xl font-semibold text-gray-900 mb-4">
                   Scopul în care datele personale sunt utilizate
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Perde P. Carmen-Eliza – Intermediar In Asigurari colectează și
-                  prelucrează datele dumneavoastră personale în următoarele
-                  scopuri:
+                  GALMAXAS SRL colectează și prelucrează datele dumneavoastră
+                  personale în următoarele scopuri:
                 </p>
 
                 <ul className="list-disc list-inside space-y-2 text-gray-700">
@@ -285,16 +292,16 @@ export default function GRPRPrivacyPolicyPage() {
               </div>
 
               {/* Data Storage */}
-              <div className="bg-teal-50 rounded-lg p-6 mb-8 border-l-4 border-teal-500">
+              <div className="bg-blue-50 rounded-lg p-6 mb-8 border-l-4 border-blue-500">
                 <h2 className="text-xl font-semibold text-gray-900 mb-4">
                   Stocarea datelor personale
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
                   Ca regulă generală, vom stoca datele dumneavoastră cu caracter
-                  personal cât timp aveți un cont în platforma asig24.ro. Puteți
-                  sa ne solicitați oricând stergerea anumitor informații sau
-                  închiderea contului.
+                  personal cât timp aveți un cont în platforma webinsurance.ro.
+                  Puteți sa ne solicitați oricând stergerea anumitor informații
+                  sau închiderea contului.
                 </p>
 
                 <p className="text-gray-700 leading-relaxed">
@@ -328,8 +335,8 @@ export default function GRPRPrivacyPolicyPage() {
                     </strong>
                     <p className="text-gray-700 mt-1">
                       Vă permite sa obțineți din partea noastră o confirmare a
-                      faptului că asig24.ro prelucrează sau nu date personale
-                      care vă privesc.
+                      faptului că webinsurance.ro prelucrează sau nu date
+                      personale care vă privesc.
                     </p>
                   </div>
 
@@ -403,9 +410,15 @@ export default function GRPRPrivacyPolicyPage() {
                     </strong>
                     <p className="text-gray-700 mt-1">
                       Puteți depune o plângere la noi în scris, inclusiv pe
-                      email, la adresa office@asig24.ro sau la Autoritatea
-                      Națională de Supraveghere a Prelucrării Datelor cu
-                      Caracter Personal.
+                      email, la adresa{' '}
+                      <a
+                        href="mailto:contact@webinsurance.ro"
+                        className="text-primary-600"
+                      >
+                        contact@webinsurance.ro
+                      </a>{' '}
+                      sau la Autoritatea Națională de Supraveghere a Prelucrării
+                      Datelor cu Caracter Personal.
                     </p>
                   </div>
                 </div>
@@ -419,17 +432,15 @@ export default function GRPRPrivacyPolicyPage() {
 
                 <ul className="list-disc list-inside space-y-2 text-gray-700">
                   <li>
-                    Prin e-mail la adresa: <strong>contact@asig24.ro</strong>
+                    Prin e-mail la adresa:{' '}
+                    <strong>contact@webinsurance.ro</strong>
                   </li>
                   <li>
                     Personal sau printr-o cerere transmisă la adresa{' '}
-                    <strong>
-                      {' '}
-                      Str. Buzau, nr. 14, Cluj-Napoca, Cluj, 400294
-                    </strong>
+                    <strong> Str. Sub Cetate, nr. 15A, Floresti, Cluj</strong>
                   </li>
                   <li>
-                    Telefonic la numărul: <strong>0741 055 712</strong>
+                    Telefonic la numărul: <strong>0724906906</strong>
                   </li>
                 </ul>
               </div>
@@ -471,7 +482,7 @@ export default function GRPRPrivacyPolicyPage() {
                   informat cu privire la eventuale modificări importante care
                   pot avea un impact asupra prelucrării datelor dumneavoastră cu
                   caracter personal, va rugăm să consultați periodic pagina web
-                  asig24.ro
+                  webinsurance.ro
                 </p>
 
                 <p className="text-gray-700 leading-relaxed mb-4">

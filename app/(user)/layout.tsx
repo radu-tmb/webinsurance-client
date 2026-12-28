@@ -13,7 +13,7 @@ function UserPageLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <div className="bg-gradient-to-br from-blue-50 via-white to-indigo-50 pt-10 pb-20">
+    <div className="bg-neutral pt-10 pb-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6 mb-6 sm:mb-8">
           <Link
@@ -42,15 +42,15 @@ function UserPageLayout({
           >
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between space-y-2 sm:space-y-0">
               <div className="flex-1">
-                <p className="text-xs sm:text-sm font-bold text-gray-600 group-hover:text-green-600 transition-colors">
+                <p className="text-xs sm:text-sm font-bold text-gray-600 group-hover:text-primary transition-colors">
                   Politele mele
                 </p>
               </div>
-              <div className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 bg-green-100 rounded-lg sm:rounded-xl flex items-center justify-center group-hover:bg-green-200 transition-colors self-end sm:self-auto">
-                <ShieldCheckIcon className="w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6 text-green-600" />
+              <div className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 bg-primary-100 rounded-lg sm:rounded-xl flex items-center justify-center group-hover:bg-primary-200 transition-colors self-end sm:self-auto">
+                <ShieldCheckIcon className="w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6 text-primary" />
               </div>
             </div>
-            <div className="flex items-center mt-2 sm:mt-3 text-green-600 opacity-0 group-hover:opacity-100 transition-opacity">
+            <div className="flex items-center mt-2 sm:mt-3 text-primary opacity-0 group-hover:opacity-100 transition-opacity">
               <span className="text-xs sm:text-sm font-medium">Vezi toate</span>
               <ArrowRightIcon className="w-3 h-3 sm:w-4 sm:h-4 ml-1" />
             </div>
@@ -62,15 +62,15 @@ function UserPageLayout({
           >
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between space-y-2 sm:space-y-0">
               <div className="flex-1">
-                <p className="text-xs sm:text-sm font-bold text-gray-600 group-hover:text-pink-600 transition-colors">
+                <p className="text-xs sm:text-sm font-bold text-gray-600 group-hover:text-accent-dark transition-colors">
                   Oferte Salvate
                 </p>
               </div>
-              <div className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 bg-pink-100 rounded-lg sm:rounded-xl flex items-center justify-center group-hover:bg-pink-200 transition-colors self-end sm:self-auto">
-                <HeartIcon className="w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6 text-pink-600" />
+              <div className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 bg-accent/20 rounded-lg sm:rounded-xl flex items-center justify-center group-hover:bg-accent/30 transition-colors self-end sm:self-auto">
+                <HeartIcon className="w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6 text-accent-dark" />
               </div>
             </div>
-            <div className="flex items-center mt-2 sm:mt-3 text-pink-600 opacity-0 group-hover:opacity-100 transition-opacity">
+            <div className="flex items-center mt-2 sm:mt-3 text-accent-dark opacity-0 group-hover:opacity-100 transition-opacity">
               <span className="text-xs sm:text-sm font-medium">Vezi toate</span>
               <ArrowRightIcon className="w-3 h-3 sm:w-4 sm:h-4 ml-1" />
             </div>

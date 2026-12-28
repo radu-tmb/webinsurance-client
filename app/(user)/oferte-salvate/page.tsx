@@ -1,11 +1,13 @@
 'use client';
 
+import {
+  PolicyType,
+  useSavedOffers,
+} from '@e30alex/insuretech-insurance-core-client';
+import { PoliciesTypeFilters } from '@e30alex/insuretech-insurance-forms-antd';
 import { Button } from 'antd';
 import Image from 'next/image';
 import { useMemo, useState } from 'react';
-
-import { PolicyType, useSavedOffers } from '@e30alex/insuretech-insurance-core-client';
-import { PoliciesTypeFilters } from '@e30alex/insuretech-insurance-forms-antd';
 
 function SavedOffersPage() {
   const [selectedPolicyType, setSelectedPolicyType] = useState<PolicyType>(
@@ -39,13 +41,19 @@ function SavedOffersPage() {
         return `/asigurare-pad/oferta?id=${orderId}`;
       case PolicyType.House:
         return `/asigurare-facultativa-locuinta/oferta?id=${orderId}`;
+      case PolicyType.Casco:
+        return `/asigurare-casco/oferta?id=${orderId}`;
+      case PolicyType.Malpraxis:
+        return `/asigurare-malpraxis/oferta?id=${orderId}`;
+      case PolicyType.RoadAssistance:
+        return `/asigurare-asistenta-rutiera/oferta?id=${orderId}`;
       default:
         return '#';
     }
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50 pt-8 pb-16">
+    <div className="min-h-screen bg-neutral pt-8 pb-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-6 sm:mb-8">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-gray-900">
@@ -79,7 +87,15 @@ function SavedOffersPage() {
                 >
                   <div className="p-4 sm:p-6">
                     <div className="flex items-start gap-4 mb-4">
-                      {offer?.vendorLogo ? (
+                      {offer.order.orderType === PolicyType.PAD ? (
+                        <Image
+                          src="/images/paid.png"
+                          alt="PADROM"
+                          width={160}
+                          height={60}
+                          className="h-10 w-auto max-w-[160px] object-contain"
+                        />
+                      ) : offer?.vendorLogo ? (
                         <Image
                           src={offer.vendorLogo}
                           alt={offer.vendorCommercialName || 'Asigurator'}

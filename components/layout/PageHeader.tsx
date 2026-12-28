@@ -1,46 +1,63 @@
 import React from 'react';
 
 interface PageHeaderProps {
-  icon: React.ForwardRefExoticComponent<
+  title: string;
+  description: string;
+  icon?: React.ForwardRefExoticComponent<
     Omit<React.SVGProps<SVGSVGElement>, 'ref'> & {
       title?: string;
       titleId?: string;
     } & React.RefAttributes<SVGSVGElement>
   >;
-  title: string;
-  description: string;
-  baseColor: string;
-  accentColor: string;
+  baseColor?: string;
+  accentColor?: string;
+  variant?: 'brand' | 'light';
 }
 
 const PageHeader: React.FC<PageHeaderProps> = ({
   icon,
   title,
   description,
-  baseColor,
-  accentColor,
+  variant = 'brand',
 }) => {
   const IconComponent = icon;
+  const isLight = variant === 'light';
+
   return (
     <section
-      className={`relative bg-gradient-to-br from-${baseColor}-900 via-${baseColor}-800 to-${accentColor}-900 text-white py-6 sm:py-8 lg:py-10 px-4 sm:px-6 lg:px-8 overflow-hidden`}
+      className={`relative overflow-hidden px-4 py-6 sm:px-6 sm:py-8 lg:px-8 lg:py-10 ${
+        isLight
+          ? 'bg-neutral text-[#1e293b]'
+          : 'bg-gradient-to-br from-primary via-primary-light to-primary-dark text-white'
+      }`}
     >
-      <div className="max-w-4xl mx-auto relative z-10">
-        <div className="text-center space-y-3 sm:space-y-4">
-          {/* Hero Content */}
+      <div className="relative z-10 mx-auto max-w-4xl">
+        <div className="space-y-3 text-center sm:space-y-4">
           <div className="flex items-center justify-center space-x-3 sm:space-x-4">
-            <div className="bg-white/10 backdrop-blur-sm rounded-lg p-2 sm:p-3 border border-white/20">
-              <IconComponent
-                className={`h-6 w-6 sm:h-8 sm:w-8 text-${baseColor}-300`}
-              />
-            </div>
-            <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white">
+            {IconComponent ? (
+              <div
+                className={`rounded-lg p-2 sm:p-3 ${
+                  isLight
+                    ? 'border border-gray-200 bg-white'
+                    : 'border border-white/20 bg-white/10 backdrop-blur-sm'
+                }`}
+              >
+                <IconComponent className="h-6 w-6 text-accent sm:h-8 sm:w-8" />
+              </div>
+            ) : null}
+            <h1
+              className={`text-xl font-bold sm:text-2xl md:text-3xl lg:text-4xl ${
+                isLight ? 'text-[#1e293b]' : 'text-white'
+              }`}
+            >
               {title}
             </h1>
           </div>
 
           <p
-            className={`text-sm sm:text-base md:text-lg text-${baseColor}-100 leading-relaxed max-w-2xl mx-auto`}
+            className={`mx-auto max-w-2xl text-sm leading-relaxed sm:text-base md:text-lg ${
+              isLight ? 'text-gray-600' : 'text-blue-100'
+            }`}
           >
             {description}
           </p>

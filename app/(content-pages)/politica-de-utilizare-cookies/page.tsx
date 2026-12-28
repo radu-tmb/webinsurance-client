@@ -4,15 +4,17 @@ import { Metadata } from 'next';
 import PageHeader from '@/components/layout/PageHeader';
 
 export const metadata: Metadata = {
-  title: 'Politica de utilizare a cookie-urilor - Asig24 | Asigurări online',
+  title:
+    'Politica de utilizare a cookie-urilor - WebInsurance | Asigurări online',
   description:
-    'Politica de utilizare a cookie-urilor pentru site-ul Asig24. Informații despre tipurile de cookie-uri și modul de gestionare a acestora.',
+    'Politica de utilizare a cookie-urilor pentru site-ul WebInsurance. Informații despre tipurile de cookie-uri și modul de gestionare a acestora.',
   keywords: 'cookie-uri, politica cookie, confidențialitate, asigurări online',
   openGraph: {
-    title: 'Politica de utilizare a Cookie-urilor - Asig24',
-    description: 'Politica de utilizare a cookie-urilor pentru site-ul Asig24.',
+    title: 'Politica de utilizare a Cookie-urilor - WebInsurance',
+    description:
+      'Politica de utilizare a cookie-urilor pentru site-ul WebInsurance.',
     type: 'website',
-    url: 'https://Asig24.ro/politica-de-utilizare-cookies',
+    url: 'https://webinsurance.ro/politica-de-utilizare-cookies',
   },
 };
 
@@ -43,7 +45,7 @@ export default function CookiesPolicyPage() {
                   sau alte echipamente ale unui utilizator de pe care se
                   accesează internetul. Cookie-ul este instalat prin solicitarea
                   emisă de către terminalul utilizatorului către un server
-                  asig24.ro sau către un server al unei terțe părți.
+                  webinsurance.ro sau către un server al unei terțe părți.
                 </p>
 
                 <p className="text-gray-700 leading-relaxed">
@@ -61,7 +63,7 @@ export default function CookiesPolicyPage() {
 
                 <p className="text-gray-700 leading-relaxed mb-4">
                   Cookie-urile asigură utilizatorilor o experiență plăcută de
-                  navigare și susțin eforturile asig24.ro pentru a oferi
+                  navigare și susțin eforturile webinsurance.ro pentru a oferi
                   servicii mai adaptate utilizatorilor, ex: – preferințele în
                   materie de confidențialitate online, coșul de cumpărături sau
                   publicitate relevantă. De asemenea, sunt utilizate în
@@ -94,9 +96,9 @@ export default function CookiesPolicyPage() {
                   raspandita si se foloseste pentru a colecta informatii precum
                   tipul de browser si sistemul de operare, pagina sursa,
                   denumirea domeniului din care vizitatorul s-a conectat la
-                  site-ul asig24.ro etc, cu scopul de a veni în întampinarea
-                  nevoilor clientilor nostrii, întelegand cum acestia folosesc
-                  pagina web.
+                  site-ul webinsurance.ro etc, cu scopul de a veni în
+                  întampinarea nevoilor clientilor nostrii, întelegand cum
+                  acestia folosesc pagina web.
                 </p>
 
                 <p className="text-gray-700 leading-relaxed">
@@ -127,7 +129,7 @@ export default function CookiesPolicyPage() {
                   De asemenea, folosim cookie-uri pentru preferințele dvs,
                   pentru a vă arăta pagina corectă în funcție de acestea și
                   ținem minte aceste setări pentru data viitoare când vizitați
-                  asig24.ro.
+                  webinsurance.ro.
                 </p>
               </div>
 
@@ -141,17 +143,20 @@ export default function CookiesPolicyPage() {
                   Cookie-urile tehnice sunt strict necesare pentru ca site-ul
                   nostru să funcționeze corect. Acestea se folosesc pentru a
                   ține minte câmpurile pe care le completați într-un formular.
-                  Aceste cookie-uri nu pot fi dezactivate. Dacă veți continua,
-                  sunteți de acord cu acestea.
+                  Aceste cookie-uri nu pot fi dezactivate și, fiind strict
+                  necesare pentru furnizarea serviciului pe care îl soliciți,
+                  nu necesită consimțământul tău.
                 </p>
 
                 <p className="text-gray-700 leading-relaxed">
-                  Puteți modifica setările oricand în funcție de browserul dvs.
+                  Îți poți gestiona opțiunile pentru celelalte
+                  categorii din „Preferințe cookie-uri”, în subsolul paginii,
+                  sau din setările browserului.
                 </p>
               </div>
 
               {/* Cookie Management */}
-              <div className="bg-indigo-50 rounded-lg p-6 mb-8 border-l-4 border-indigo-500">
+              <div className="bg-blue-50 rounded-lg p-6 mb-8 border-l-4 border-blue-500">
                 <h2 className="text-xl font-semibold text-gray-900 mb-4">
                   Gestionarea cookie-urilor
                 </h2>
@@ -159,21 +164,8 @@ export default function CookiesPolicyPage() {
                 <p className="text-gray-700 leading-relaxed mb-4">
                   Puteți în orice moment modifica setările dumneavoastră cookie
                   (de exemplu, sa fiți alertați atunci când cookie-urile sunt
-                  trimise către computerul dumneavoastră), făcând click pe
-                  link-ul corespunzător browserului dvs:
+                  trimise către computerul dumneavoastră).
                 </p>
-
-                <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4">
-                  <li>
-                    <strong>Mozilla Firefox</strong>
-                  </li>
-                  <li>
-                    <strong>Google Chrome</strong>
-                  </li>
-                  <li>
-                    <strong>Internet Explorer</strong>
-                  </li>
-                </ul>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
                   Daca faceți acest lucru, va rugăm sa aveți în vedere faptul că
@@ -187,12 +179,12 @@ export default function CookiesPolicyPage() {
                   salvate pană cand decideți să faceți modificări suplimentare,
                   în cazul în care nu mai doriți acest lucru. Rețineți că puteți
                   accesa această pagină și link-ul în orice moment, facând click
-                  pe &ldquo;Politica de cookies&rdquo;.
+                  pe “Politica de cookies”.
                 </p>
               </div>
 
               {/* Types of Cookies */}
-              <div className="bg-teal-50 rounded-lg p-6 mb-8 border-l-4 border-teal-500">
+              <div className="bg-blue-50 rounded-lg p-6 mb-8 border-l-4 border-blue-500">
                 <h2 className="text-xl font-semibold text-gray-900 mb-4">
                   Tipuri de cookie-uri
                 </h2>
@@ -235,12 +227,12 @@ export default function CookiesPolicyPage() {
               {/* Cookies Used on Site */}
               <div className="bg-orange-50 rounded-lg p-6 mb-8 border-l-4 border-orange-500">
                 <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Cookie-uri utilizate pe site-ul asig24.ro
+                  Cookie-uri utilizate pe site-ul webinsurance.ro
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  O vizită pe site-ul asig24.ro poate plasa următoarele tipuri
-                  de cookie-uri:
+                  O vizită pe site-ul webinsurance.ro poate plasa următoarele
+                  tipuri de cookie-uri:
                 </p>
 
                 <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4">
@@ -273,37 +265,64 @@ export default function CookiesPolicyPage() {
                   descrierea unor Cookie-uri folosite pe acest website:
                 </p>
 
-                <div className="space-y-4">
-                  <div>
-                    <strong className="text-gray-900">
-                      1. Cookie-uri first party, setate de website
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Cookie-uri setate direct de către site-ul nostru pentru
-                      funcționalități de bază.
-                    </p>
-                  </div>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left text-sm">
+                    <thead>
+                      <tr className="border-b border-gray-300 text-gray-900">
+                        <th className="py-2 pr-4 font-semibold">Nume</th>
+                        <th className="py-2 pr-4 font-semibold">Tip</th>
+                        <th className="py-2 pr-4 font-semibold">Scop</th>
+                        <th className="py-2 font-semibold">Durată</th>
+                      </tr>
+                    </thead>
 
-                  <div>
-                    <strong className="text-gray-900">
-                      2. Cookie-uri third party, setate de Google Analytics și
-                      de pluginul cookiebar
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      __utma, __utmb, __utmc, __utmt, __utmz – pentru preluare
-                      date pur statistice, fără caracter personal
-                    </p>
-                    <p className="text-gray-700 mt-1">
-                      Cb-enabled – setat de modulul cookiebar (pentru afișarea
-                      disclaimer)
-                    </p>
-                  </div>
+                    <tbody className="text-gray-700">
+                      <tr className="border-b border-gray-200">
+                        <td className="py-2 pr-4 font-mono text-xs">
+                          access_token
+                        </td>
+                        <td className="py-2 pr-4">First party, necesar</td>
+                        <td className="py-2 pr-4">
+                          Te menține autentificat în contul tău
+                        </td>
+                        <td className="py-2">7 zile</td>
+                      </tr>
+
+                      <tr className="border-b border-gray-200">
+                        <td className="py-2 pr-4 font-mono text-xs">
+                          pending_token
+                        </td>
+                        <td className="py-2 pr-4">First party, necesar</td>
+                        <td className="py-2 pr-4">
+                          Finalizarea autentificării în doi pași și resetarea
+                          parolei
+                        </td>
+                        <td className="py-2">7 zile</td>
+                      </tr>
+
+                      <tr>
+                        <td className="py-2 pr-4 font-mono text-xs">
+                          webinsurance-cookie-consent
+                        </td>
+                        <td className="py-2 pr-4">
+                          First party, necesar (stocare locală)
+                        </td>
+                        <td className="py-2 pr-4">
+                          Reține chiar opțiunea ta privind cookie-urile, ca să
+                          nu fii întrebat la fiecare pagină
+                        </td>
+                        <td className="py-2">6 luni</td>
+                      </tr>
+                    </tbody>
+                  </table>
                 </div>
 
                 <p className="text-gray-700 leading-relaxed mt-4">
-                  Dintre toate cookie-urile mentionate mai sus, __utmc si
-                  language sunt cookie-uri de sesiune, astfel ele se sterg la
-                  închiderea browser-ului.
+                  În acest moment site-ul <strong>nu încarcă</strong>{' '}
+                  instrumente de analiză sau de publicitate și nu plasează
+                  cookie-uri de la terți. Dacă vom adăuga astfel de instrumente,
+                  ele vor fi încărcate numai după ce îți dai acordul pentru
+                  categoria respectivă, iar tabelul de mai sus va fi actualizat.
                 </p>
               </div>
 
@@ -316,29 +335,11 @@ export default function CookiesPolicyPage() {
                 <p className="text-gray-700 leading-relaxed mb-4">
                   Toate browserele moderne oferă posibilitatea de a schimba
                   setările cookie-urilor. Acestea se găsesc de regula în
-                  &ldquo;opțiuni&rdquo; sau în meniul de
-                  &ldquo;preferințe&rdquo; al browserului. Este posibilă setarea
-                  din browser pentru ca aceste cookie-uri să nu mai fie
-                  acceptate, sau browserul poate fi setat să accepte cookie-uri
-                  doar de la un site anume.
+                  “opțiuni” sau în meniul de “preferințe” al browserului. Este
+                  posibilă setarea din browser pentru ca aceste cookie-uri să nu
+                  mai fie acceptate, sau browserul poate fi setat să accepte
+                  cookie-uri doar de la un site anume.
                 </p>
-
-                <p className="text-gray-700 leading-relaxed mb-4">
-                  Puteți folosi următoarele linkuri pentru a seta utilizarea
-                  cookie-urilor, în funcție de tipul de browser folosit:
-                </p>
-
-                <ul className="list-disc list-inside space-y-2 text-gray-700">
-                  <li>
-                    <strong>Mozilla Firefox</strong>
-                  </li>
-                  <li>
-                    <strong>Google Chrome</strong>
-                  </li>
-                  <li>
-                    <strong>Internet Explorer</strong>
-                  </li>
-                </ul>
               </div>
 
               {/* Final Note */}
@@ -348,16 +349,27 @@ export default function CookiesPolicyPage() {
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Dacă veți continua, sunteți de acord cu acestea. Puteți
-                  modifica setările oricând în funcție de browserul
-                  dumneavoastră.
+                  Cookie-urile strict necesare sunt plasate fără consimțământ,
+                  pentru că fără ele site-ul nu poate funcționa. Pentru orice
+                  altă categorie îți cerem acordul printr-un banner, la prima
+                  vizită. Până când alegi, nu plasăm cookie-uri de analiză sau
+                  de marketing, iar refuzul este la fel de simplu ca acceptarea.
+                </p>
+
+                <p className="text-gray-700 leading-relaxed mb-4">
+                  Îți poți retrage sau modifica acordul oricând, fără să îți
+                  afecteze accesul la site, din linkul{' '}
+                  <strong>„Preferințe cookie-uri”</strong> aflat în subsolul
+                  fiecărei pagini. Alegerea ta este păstrată 6 luni, după care
+                  te vom întreba din nou.
                 </p>
 
                 <p className="text-gray-700 leading-relaxed font-medium">
-                  Navigarea pe site-ul nostru este posibilă doar cu acceptarea
-                  &ldquo;Politicii de confidențialitate si prelucrare a datelor
-                  cu caracter personal&rdquo;, &ldquo;Politicii de
-                  cookies&rdquo; și a &ldquo;Termenilor și condițiilor&rdquo;.
+                  Poți folosi site-ul și dacă refuzi cookie-urile opționale.
+                  Pentru emiterea unei polițe îți sunt necesare acceptarea
+                  „Termenilor și condițiilor” și luarea la cunoștință a
+                  „Politicii de confidențialitate și prelucrare a datelor cu
+                  caracter personal”.
                 </p>
               </div>
             </div>

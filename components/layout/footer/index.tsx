@@ -1,33 +1,70 @@
+import { WhatsAppOutlined } from '@ant-design/icons';
 import {
+  BriefcaseIcon,
   BuildingOfficeIcon,
   EnvelopeIcon,
   GlobeAltIcon,
   HomeIcon,
+  LifebuoyIcon,
   MapPinIcon,
   PhoneIcon,
   ScaleIcon,
   ShieldCheckIcon,
-  TruckIcon,
+  WrenchScrewdriverIcon,
 } from '@heroicons/react/24/outline';
+import Image from 'next/image';
 import Link from 'next/link';
+
+import CookiePreferencesButton from '@/components/layout/CookiePreferencesButton';
 import React from 'react';
+
+import CarIcon from '@/components/icons/CarIcon';
+
+const footerPhoneNumbers = [
+  {
+    label: 'Asigurări',
+    display: '0724906906',
+    tel: 'tel:0724906906',
+    whatsapp: 'https://wa.me/+40724906906',
+  },
+  {
+    label: 'Achiziții & Finanțări WEBCAR',
+    display: '0711909111',
+    tel: 'tel:0711909111',
+    whatsapp: 'https://wa.me/+40711909111',
+  },
+];
 
 const Footer = () => {
   const navigation = {
     services: [
-      { name: 'Asigurare RCA', href: '/asigurare-rca', icon: TruckIcon },
+      { name: 'RCA', href: '/asigurare-rca', icon: CarIcon },
       {
-        name: 'Asigurare medicală pentru călătorii',
+        name: 'CASCO',
+        href: '/asigurare-casco',
+        icon: WrenchScrewdriverIcon,
+      },
+      {
+        name: 'ASISTENȚĂ RUTIERĂ',
+        href: '/asigurare-asistenta-rutiera',
+        icon: LifebuoyIcon,
+      },
+      {
+        name: 'CĂLĂTORIE',
         href: '/asigurare-travel',
         icon: GlobeAltIcon,
       },
-      { name: 'Asigurare PAD', href: '/asigurare-pad', icon: HomeIcon },
+      { name: 'LOCUINȚĂ', href: '/asigurare-pad', icon: HomeIcon },
       {
         name: 'Asigurare facultativă locuințe',
         href: '/asigurare-facultativa-locuinta',
         icon: ShieldCheckIcon,
       },
-      { name: 'Imobiliare', href: '/imobiliare', icon: BuildingOfficeIcon },
+      {
+        name: 'MALPRAXIS',
+        href: '/asigurare-malpraxis',
+        icon: BriefcaseIcon,
+      },
     ],
     social: [
       {
@@ -73,46 +110,37 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-gray-900 text-white">
+    <footer className="border-t border-gray-200 bg-neutral text-[#1e293b]">
       <div className="max-w-7xl mx-auto py-12 px-4 overflow-hidden sm:px-6 lg:px-8">
         {/* Main Footer Content */}
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 mb-8">
-          {/* Company Info */}
-          <div className="lg:col-span-1">
-            <div className="flex items-center space-x-3 mb-4">
-              <div className="w-10 h-10 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-xl flex items-center justify-center">
-                <ShieldCheckIcon className="w-6 h-6 text-white" />
-              </div>
-              <div>
-                <h3 className="text-xl font-bold bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
-                  Asig24
-                </h3>
-                <p className="text-sm text-gray-400">
-                  Protecție completă pentru viitorul tău
-                </p>
-              </div>
-            </div>
-            <p className="text-gray-300 mb-6 leading-relaxed">
-              Cu peste 25 de ani de experiență pe piața românească, suntem
-              partenerul tău de încredere pentru toate tipurile de asigurări.
-            </p>
-          </div>
-
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
           {/* Services */}
           <div className="lg:col-span-1">
-            <h3 className="text-lg font-semibold text-white mb-4">
+            <h3 className="text-lg font-semibold text-[#1e293b] mb-4">
               Serviciile noastre
             </h3>
             <div className="space-y-2">
               {navigation.services.map(service => {
-                const Icon = service.icon;
+                const isImportAuto = service.href === '/solutii-webcar';
+
                 return (
                   <Link
                     key={service.name}
                     href={service.href}
-                    className="flex items-center space-x-2 text-gray-300 hover:text-blue-400 transition-colors duration-200 group"
+                    className="flex items-center space-x-2 text-gray-700 hover:text-primary transition-colors duration-200 group"
                   >
-                    <Icon className="h-4 w-4 text-blue-500 group-hover:text-blue-400" />
+                    {isImportAuto ? (
+                      <Image
+                        src="/images/w-ins-icon-gold.png"
+                        alt=""
+                        width={16}
+                        height={16}
+                        className="h-4 w-4 rounded-sm"
+                        unoptimized
+                      />
+                    ) : (
+                      <service.icon className="h-4 w-4 text-accent group-hover:text-accent-dark" />
+                    )}
                     <span>{service.name}</span>
                   </Link>
                 );
@@ -122,35 +150,36 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div className="lg:col-span-1">
-            <h3 className="text-lg font-semibold text-white mb-4">
+            <h3 className="text-lg font-semibold text-[#1e293b] mb-4">
               Link-uri rapide
             </h3>
             <div className="space-y-2">
               <Link
                 href="/termeni-si-conditii"
-                className="block text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                className="block text-gray-700 hover:text-accent transition-colors duration-200"
               >
                 Termeni și condiții
               </Link>
               <Link
                 href="/politica-de-confidentialitate-gdpr"
-                className="block text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                className="block text-gray-700 hover:text-accent transition-colors duration-200"
               >
                 Politica de confidențialitate (GDPR)
               </Link>
               <Link
                 href="/politica-de-utilizare-cookies"
-                className="block text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                className="block text-gray-700 hover:text-accent transition-colors duration-200"
               >
                 Politica de utilizare a cookie-urilor
               </Link>
+              <CookiePreferencesButton className="block text-left text-gray-700 hover:text-accent transition-colors duration-200" />
             </div>
           </div>
 
           {/* Newsletter & Social */}
           <div className="lg:col-span-1">
             <div>
-              <h4 className="text-lg font-semibold text-white mb-4">
+              <h4 className="text-lg font-semibold text-[#1e293b] mb-4">
                 Urmărește-ne
               </h4>
               <div className="flex space-x-4 mb-6">
@@ -158,7 +187,7 @@ const Footer = () => {
                   <a
                     key={item.name}
                     href={item.href}
-                    className="text-gray-400 hover:text-blue-400 transition-colors duration-200"
+                    className="text-gray-600 hover:text-accent transition-colors duration-200"
                   >
                     <span className="sr-only">{item.name}</span>
                     <item.icon className="h-6 w-6" aria-hidden="true" />
@@ -169,48 +198,67 @@ const Footer = () => {
 
             {/* Contact Info */}
             <div className="space-y-3">
-              <a href="tel:0741055712" className="flex items-center space-x-3">
-                <PhoneIcon className="h-5 w-5 text-blue-400" />
-                <span className="text-gray-300">0741 055 712</span>
-              </a>
+              {footerPhoneNumbers.map(phone => (
+                <div key={phone.display} className="flex flex-col gap-1">
+                  <span className="text-gray-700">{phone.label}</span>
+                  <span className="flex items-center gap-3">
+                    <span className="text-gray-700">{phone.display}</span>
+                    <a
+                      href={phone.tel}
+                      aria-label={`Sună la ${phone.display}`}
+                      title={`Sună la ${phone.display}`}
+                      className="text-accent transition-colors hover:text-[#1e293b]"
+                    >
+                      <PhoneIcon className="h-5 w-5" />
+                    </a>
+                    <Link
+                      href={phone.whatsapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`WhatsApp ${phone.display}`}
+                      title={`WhatsApp ${phone.display}`}
+                      className="text-green-500 transition-colors hover:text-green-600"
+                    >
+                      <WhatsAppOutlined className="block text-[20px] leading-none" />
+                    </Link>
+                  </span>
+                </div>
+              ))}
               <a
-                href="mailto:contact@asig24.ro"
+                href="mailto:contact@webinsurance.ro"
                 className="flex items-center space-x-3"
               >
-                <EnvelopeIcon className="h-5 w-5 text-blue-400" />
-                <span className="text-gray-300">contact@asig24.ro</span>
+                <EnvelopeIcon className="h-5 w-5 text-accent" />
+                <span className="text-gray-700">contact@webinsurance.ro</span>
               </a>
               <div className="flex items-center space-x-3">
-                <MapPinIcon className="h-5 w-5 text-blue-400" />
-                <span className="text-gray-300">Cluj-Napoca, România</span>
+                <MapPinIcon className="h-5 w-5 text-accent" />
+                <span className="text-gray-700">Cluj-Napoca, România</span>
               </div>
             </div>
           </div>
         </div>
 
         {/* Regulatory Information */}
-        <div className="border-t border-gray-800 pt-8 mb-6">
-          <div className="bg-gray-800/50 rounded-xl p-6">
+        <div className="border-t border-gray-300 pt-8 mb-6">
+          <div className="rounded-xl border-2 border-gray-400 bg-white p-6">
             <div className="flex items-center justify-center mb-4">
-              <ScaleIcon className="h-6 w-6 text-blue-400 mr-2" />
-              <h4 className="text-lg font-semibold text-white">
+              <ScaleIcon className="h-6 w-6 text-accent mr-2" />
+              <h4 className="text-lg font-semibold text-[#1e293b]">
                 Informații regulatorii
               </h4>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-center justify-items-center">
               <div className="flex flex-col items-center space-y-2">
-                <BuildingOfficeIcon className="h-8 w-8 text-blue-400" />
-                <p className="text-sm font-medium text-white">
-                  Polițele de asigurare sunt emise prin intermediul Inter Broker
-                  de Asigurare
-                </p>
-
-                <p className="text-sm font-medium text-white">
-                  Agent: Perde Carmen Eliza
-                </p>
-                <p className="text-sm font-medium text-white">
-                  Cod RAF: 542390
+                <BuildingOfficeIcon className="h-8 w-8 text-accent" />
+                <p className="text-sm font-medium text-[#1e293b]">
+                  Distribuția polițelor de asigurare se realizează prin
+                  platforma webinsurance.ro.
+                  <br />
+                  Agent: <span className="font-semibold">Gal Horea Mihai</span>,
+                  Cod RAF: <span className="font-semibold">43176</span>, în
+                  calitate de asistent în brokeraj al Inter Broker de Asigurare
                 </p>
               </div>
 
@@ -219,12 +267,12 @@ const Footer = () => {
                   href="https://www.asfromania.ro/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex flex-col items-center space-y-2 hover:text-blue-400 transition-colors duration-200"
+                  className="flex flex-col items-center space-y-2 hover:text-accent transition-colors duration-200"
                 >
                   <BuildingOfficeIcon className="h-8 w-8 text-yellow-400" />
                   <div>
-                    <p className="text-sm font-medium text-white">ASF</p>
-                    <p className="text-xs text-gray-400">
+                    <p className="text-sm font-medium text-[#1e293b]">ASF</p>
+                    <p className="text-xs text-gray-600">
                       Autoritatea de Supraveghere Financiară
                     </p>
                   </div>
@@ -236,12 +284,12 @@ const Footer = () => {
                   href="https://anpc.ro/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex flex-col items-center space-y-2 hover:text-blue-400 transition-colors duration-200"
+                  className="flex flex-col items-center space-y-2 hover:text-accent transition-colors duration-200"
                 >
-                  <ScaleIcon className="h-8 w-8 text-purple-400" />
+                  <ScaleIcon className="h-8 w-8 text-accent" />
                   <div>
-                    <p className="text-sm font-medium text-white">ANPC</p>
-                    <p className="text-xs text-gray-400">
+                    <p className="text-sm font-medium text-[#1e293b]">ANPC</p>
+                    <p className="text-xs text-gray-600">
                       Protecția consumatorilor
                     </p>
                   </div>
@@ -253,12 +301,12 @@ const Footer = () => {
                   href="https://www.salfin.ro/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex flex-col items-center space-y-2 hover:text-blue-400 transition-colors duration-200"
+                  className="flex flex-col items-center space-y-2 hover:text-accent transition-colors duration-200"
                 >
-                  <ScaleIcon className="h-8 w-8 text-purple-400" />
+                  <ScaleIcon className="h-8 w-8 text-accent" />
                   <div>
-                    <p className="text-sm font-medium text-white">SALFIN</p>
-                    <p className="text-xs text-gray-400">
+                    <p className="text-sm font-medium text-[#1e293b]">SALFIN</p>
+                    <p className="text-xs text-gray-600">
                       Soluționare alternativă a litigiilor
                     </p>
                   </div>
@@ -269,10 +317,10 @@ const Footer = () => {
         </div>
 
         {/* Copyright */}
-        <div className="border-t border-gray-800 pt-6">
+        <div className="border-t border-gray-300 pt-6">
           <div className="text-center">
-            <p className="text-gray-400 text-sm">
-              © 2025 Asig24. Toate drepturile rezervate.
+            <p className="text-gray-600 text-sm">
+              © 2026 WebInsurance. Toate drepturile rezervate.
             </p>
           </div>
         </div>

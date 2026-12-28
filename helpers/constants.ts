@@ -1,15 +1,18 @@
 import {
-  BuildingOfficeIcon,
+  BriefcaseIcon,
   DocumentTextIcon,
   EnvelopeIcon,
   GlobeAltIcon,
   HeartIcon,
   HomeIcon,
+  LifebuoyIcon,
   PhoneIcon,
   ShieldCheckIcon,
-  TruckIcon,
   UserIcon,
+  WrenchScrewdriverIcon,
 } from '@heroicons/react/24/outline';
+
+import CarIcon from '@/components/icons/CarIcon';
 
 export const mainNavigation: NavigationItem[] = [
   {
@@ -28,8 +31,20 @@ export const mainNavigation: NavigationItem[] = [
       {
         name: 'ASIGURARE RCA',
         href: '/asigurare-rca',
-        icon: TruckIcon,
+        icon: CarIcon,
         description: 'Asigurare obligatorie pentru vehicule',
+      },
+      {
+        name: 'ASIGURARE CASCO',
+        href: '/asigurare-casco',
+        icon: WrenchScrewdriverIcon,
+        description: 'Asigurare facultativă pentru vehicule',
+      },
+      {
+        name: 'ASIGURARE ASISTENȚĂ RUTIERĂ',
+        href: '/asigurare-asistenta-rutiera',
+        icon: LifebuoyIcon,
+        description: 'Tractare și depanare 24/7',
       },
       {
         name: 'ASIGURARE TRAVEL',
@@ -49,7 +64,19 @@ export const mainNavigation: NavigationItem[] = [
         icon: ShieldCheckIcon,
         description: 'Asigurare suplimentară pentru locuințe',
       },
+      {
+        name: 'ASIGURARE MALPRAXIS',
+        href: '/asigurare-malpraxis',
+        icon: BriefcaseIcon,
+        description: 'Răspundere civilă profesională pentru personal medical',
+      },
     ],
+  },
+  {
+    name: 'Import Auto WEBCAR.eu',
+    href: '/solutii-webcar',
+    icon: CarIcon,
+    description: 'Import Auto WEBCAR.eu',
   },
   {
     name: 'Contact',
@@ -61,22 +88,24 @@ export const mainNavigation: NavigationItem[] = [
 
 export const authItems: NavigationItem[] = [
   {
-    name: 'Am deja cont',
+    name: 'Intră în cont',
     href: '/login',
     icon: UserIcon,
-    iconContainerClassName: 'bg-gradient-to-r from-green-500 to-emerald-600',
+    iconContainerClassName: 'bg-primary',
     iconClassName: 'text-white',
     description: 'Conectează-te la contul existent',
   },
   {
-    name: 'Nu am cont',
+    name: 'Creează cont',
     href: '/register',
     icon: ShieldCheckIcon,
-    iconContainerClassName: 'bg-gradient-to-r from-blue-500 to-indigo-600',
-    iconClassName: 'text-white',
+    iconContainerClassName: 'bg-accent',
+    iconClassName: 'text-primary',
     description: 'Creează un cont nou și cere ofertă',
   },
 ];
+
+export const WEBCAR_SITE_URL = 'https://www.webcar.eu/ro-ro';
 
 export const userItems: NavigationItem[] = [
   {

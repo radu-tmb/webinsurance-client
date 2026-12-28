@@ -7,6 +7,8 @@ html,
 body {
   padding: 0;
   margin: 0;
+  background-color: #f8f9fa;
+  color: #1e293b;
   font-family:
     -apple-system,
     BlinkMacSystemFont,
@@ -39,16 +41,16 @@ a {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: #f8f9fa;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #888;
+  background: #2b548a;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #555;
+  background: #1b365d;
 }
 
 /* Mobile-specific styles for bottom navigation */
@@ -161,6 +163,30 @@ select {
   border-color: #bbf7d0 !important;
 }
 
+/* Every Ant Design dropdown - Select, TreeSelect, Cascader, AutoComplete -
+   renders into `.ant-select-dropdown`, so these two rules fix all of them at
+   once instead of each call site passing a `popupClassName`.
+
+   Ant Design sets `white-space: nowrap` plus an ellipsis on the option text.
+   That is fine for "Da / Nu" and unreadable for the labels this platform
+   actually carries: insurer product names, DRPCIV vehicle categories, travel
+   zones. The option was cut off mid-word with no way to see the rest, and on
+   a phone the whole popup could sit wider than the screen.
+
+   So: let a long option wrap onto a second line, and never let the popup grow
+   past the viewport. The width cap matters for the selects that pass
+   `popupMatchSelectWidth={false}` to escape a narrow field - without it they
+   escape the screen too. `overflow-wrap: anywhere` is the safety net for an
+   unbroken token (a long VIN, a code with no spaces). */
+.ant-select-dropdown {
+  max-width: calc(100vw - 2rem);
+}
+
+.ant-select-dropdown .ant-select-item-option-content {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .styled-modal .ant-modal-content {
   padding: 0 !important;
 }
@@ -169,8 +195,8 @@ select {
   padding: 20px 24px !important;
   background-image: linear-gradient(
     to right,
-    rgb(239, 246, 255),
-    rgb(238, 242, 255)
+    #f3f6fa,
+    #e6edf5
   ) !important;
 }
 
@@ -186,7 +212,7 @@ select {
   bottom: 0;
   left: 0;
   padding: 20px;
-  background-color: rgb(249, 250, 251);
+  background-color: #f8f9fa;
   border-radius: 0 0 8px 8px;
 }
 
