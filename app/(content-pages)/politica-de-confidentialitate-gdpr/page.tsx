@@ -32,468 +32,388 @@ export default function GRPRPrivacyPolicyPage() {
       <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <div className="bg-white rounded-xl shadow-lg border border-gray-200 p-6 sm:p-8 lg:p-10">
-            {/* Introduction */}
             <div className="prose prose-lg max-w-none">
+              {/* Introduction */}
               <div className="bg-blue-50 rounded-lg p-6 mb-8 border-l-4 border-blue-500">
                 <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Politica de prelucrare a datelor cu caracter personal GDPR
-                </h2>
-
-                <p className="text-gray-700 leading-relaxed mb-4">
-                  GALMAXAS SRL, proprietar al website-ului webinsurance.ro,
-                  înregistrată la Registrul Comerțului sub C.I.F. 38759521,
-                  având sediul pe Str. Sub Cetate, nr. 15A, Floresti, Cluj, tel.
-                  <a href="tel:0724906906" className="text-primary-600">
-                    0724906906
-                  </a>
-                  , email{' '}
-                  <a
-                    href="mailto:contact@webinsurance.ro"
-                    className="text-primary-600"
-                  >
-                    contact@webinsurance.ro
-                  </a>
-                  , reprezentata de Gal Horea Mihai înregistrat în Registrul
-                  Intermediarilor în Asigurări și/sau Reasigurări sub numărul
-                  RAF43176 ca asistent în brokeraj al Inter Broker de Asigurare
-                  SRL, număr înregistrare Registrul Brokerilor RBK-690,
-                  reprezentata legal prin Gal Horea Mihai în vederea prestării
-                  serviciilor de asistent în brokeraj și a prestării serviciilor
-                  de intermediere și vânzare a altor produse conexe (roviniete,
-                  asistență rutieră etc), colectează și prelucrează datele
-                  personale în conformitate cu prevederile legale în materie de
-                  prelucrare a datelor cu caracter personal. Rolul prezentei
-                  informări este de a explica modul în care datele dumneavoastră
-                  personale sunt utilizate și scopul în care acestea sunt
-                  folosite.
-                </p>
-              </div>
-
-              {/* Important Notice */}
-              <div className="bg-yellow-50 rounded-lg p-6 mb-8 border-l-4 border-yellow-500">
-                <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Va rugăm să citiți cu atenție această Notificare
+                  Informare privind prelucrarea datelor cu caracter personal
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed">
-                  GALMAXAS SRL în calitate de operator autorizat de date
-                  personale apreciază vizita dumneavoastră pe site-ul
-                  webinsurance.ro și interesul fată de serviciile și produsele
-                  oferite. Protecția datelor dumneavoastră cu caracter personal
-                  („datele dumneavoastră”) este importantă pentru noi și dorim
-                  să vă simțiți în siguranță vizitând site-ul nostru.
+                  Acest formular este întocmit în baza Regulamentului (UE)
+                  2016/679 privind prelucrarea datelor cu caracter personal și
+                  are ca scop informarea dumneavoastră cu privire la scopurile
+                  prelucrării, temeiul juridic și durata prelucrării, precum și
+                  drepturile pe care le aveți în legătură cu prelucrarea unor
+                  astfel de date.
                 </p>
               </div>
 
-              {/* Data Collection */}
-              <div className="bg-green-50 rounded-lg p-6 mb-8 border-l-4 border-green-500">
+              {/* 1. Operatorii de date */}
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">
+                1. Operatorii de date
+              </h2>
+              <p className="text-gray-700 leading-relaxed mb-4">
+                Prelucrarea datelor dumneavoastră cu caracter personal se va
+                face de către Inter Broker de Asigurare SRL, denumită
+                Societatea, persoană juridică română, cu sediul social în
+                Oradea, str. Nojoridului nr. 270, județul Bihor, telefon{' '}
+                <a href="tel:0259414243" className="text-primary-600">
+                  0259414243
+                </a>
+                , e-mail{' '}
+                <a
+                  href="mailto:office@euteasigur.ro"
+                  className="text-primary-600"
+                >
+                  office@euteasigur.ro
+                </a>
+                , înregistrată la ONRC sub nr. J05/1228/2011, CUI 28647300, cod
+                RBK-690, în calitate de operator asociat împreună cu societățile
+                de asigurare cu care avem încheiat acord de asociere privind
+                prelucrarea datelor cu caracter personal (denumiți colectiv
+                „Operatori”).
+              </p>
+              <p className="text-gray-700 leading-relaxed mb-4">
+                Pentru mai multe informații referitoare la Operatori, vă rugăm
+                să vizitați{' '}
+                <a
+                  href="https://www.euteasigur.ro/operatori-asociati"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-600"
+                >
+                  www.euteasigur.ro/operatori-asociati
+                </a>
+                .
+              </p>
+              <p className="text-gray-700 leading-relaxed mb-8">
+                Esența acordului de asociere o reprezintă colaborarea dintre
+                Operatori în vederea oferirii de servicii de
+                asigurare/reasigurare (emiterea de oferte de asigurare, emiterea
+                și administrarea polițelor), conform scopurilor (i), (ii) și (v)
+                detaliate mai jos.
+              </p>
+
+              {/* 2. Categorii de date */}
+              <div className="bg-indigo-50 rounded-lg p-6 mb-8 border-l-4 border-indigo-500">
                 <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Ce informații colectăm de la dumneavoastră?
+                  2. Categorii de date cu caracter personal prelucrate
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Când vizitați site-ul webinsurance.ro, serverul dedicat
-                  acestui site înregistrează automat detalii despre vizita
-                  dumneavoastră incluzând:
+                  Operatorii vor prelucra următoarele categorii de date cu
+                  caracter personal, constând în, dar fără a se limita la:
                 </p>
-
-                <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4">
-                  <li>adresa IP;</li>
-                  <li>tipul de sofware utilizat de browser;</li>
-                  <li>data și durata vizitei dumneavoastră.</li>
-                </ul>
-
-                <p className="text-gray-700 leading-relaxed mb-4">
-                  De asemenea, colectăm și prelucrăm diferite tipuri de date
-                  incluzând:
-                </p>
-
-                <ul className="list-disc list-inside space-y-2 text-gray-700">
-                  <li>nume, prenume;</li>
-                  <li>adresă;</li>
-                  <li>date de contact (telefon, email).</li>
-                </ul>
-              </div>
-
-              {/* Data Categories */}
-              <div className="bg-purple-50 rounded-lg p-6 mb-8 border-l-4 border-purple-500">
-                <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Categorii de date personale prelucrate
-                </h2>
 
                 <div className="space-y-4">
                   <div>
                     <strong className="text-gray-900">
-                      1. Date personale de identificare
+                      Date personale de identificare
                     </strong>
                     <p className="text-gray-700 mt-1">
-                      Nume, prenume, adresă, varstă, data nașterii, sex,
-                      telefon, e-mail, CNP, permis conducere, CI, pasaport,
-                      naționalitate, semnatură olografă și semnatură în format
-                      digital.
+                      Ale asiguratului, date privind contractantul și/sau
+                      beneficiarii poliței, respectiv plătitorul poliței: nume,
+                      prenume, adresă, CNP, cetățenia, datele de contact
+                      (numărul de telefon și adresa de e-mail precizate de către
+                      persoana vizată), starea civilă, seria și numărul cărții
+                      de identitate, pașaportului și/sau permisului de
+                      conducere, semnătura olografă sau electronică extinsă,
+                      date biometrice.
                     </p>
                   </div>
 
                   <div>
                     <strong className="text-gray-900">
-                      2. Date privind familia și stilul de viață
+                      Date privind obiectul asigurării
                     </strong>
                     <p className="text-gray-700 mt-1">
-                      Starea civilă, detalii despre
-                      familie/soț/partener/copii/persoane în întreținere,
-                      hobby-uri, sporturi practicate.
+                      Informațiile privind bunurile sau persoanele asigurabile
+                      ori istoricul de daune, după caz, funcția/ocupația,
+                      hobby-urile, informațiile incluse în documentele care
+                      atestă dreptul de proprietate asupra bunului pentru care
+                      se solicită ofertă de asigurare și în alte documente puse
+                      la dispoziție de către persoana vizată pentru evaluarea
+                      riscului.
+                    </p>
+                  </div>
+
+                  <div>
+                    <strong className="text-gray-900">Date financiare</strong>
+                    <p className="text-gray-700 mt-1">
+                      Informații legate de contul bancar, venituri, facilități
+                      fiscale sau beneficii sociale, obligații fiscale, venituri
+                      din alte surse.
                     </p>
                   </div>
 
                   <div>
                     <strong className="text-gray-900">
-                      3. Date privind educația și experiența profesională
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Istoric educație și training, calificări, certificări.
-                    </p>
-                  </div>
-
-                  <div>
-                    <strong className="text-gray-900">
-                      4. Date privind activitățile de afaceri
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Ocupație, funcție, istoric profesional, bunuri sau
-                      servicii furnizate.
-                    </p>
-                  </div>
-
-                  <div>
-                    <strong className="text-gray-900">
-                      5. Date privind istoricul de asigurare
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Informații privind polițele de asigurare și daunele
-                      aferente acestora.
-                    </p>
-                  </div>
-
-                  <div>
-                    <strong className="text-gray-900">
-                      6. Date privind sănătatea
+                      Date cu caracter personal privind sănătatea
                     </strong>
                     <p className="text-gray-700 mt-1">
                       Date privind starea de sănătate fizică și psihică sau
-                      afecțiunile medicale declarate.
+                      afecțiunile medicale declarate în chestionarele medicale
+                      și care rezultă din analizele medicale efectuate la
+                      încheierea unui contract de asigurare, datele medicale
+                      colectate de la furnizorii de servicii medicale pentru
+                      decontarea serviciilor accesate de către asigurat, precum
+                      și cele colectate în procesul de despăgubire în cazul unui
+                      eveniment asigurat.
                     </p>
                   </div>
 
                   <div>
                     <strong className="text-gray-900">
-                      7. Detalii personale financiare
+                      Informații cu privire la locația, imaginea și
+                      înregistrările audio-video ale persoanelor fizice
                     </strong>
                     <p className="text-gray-700 mt-1">
-                      Informații legate de contul bancar, venituri, facilități
-                      fiscale sau beneficii sociale.
-                    </p>
-                  </div>
-
-                  <div>
-                    <strong className="text-gray-900">
-                      8. Date privind bunurile deținute
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Date privind autovehiculul, imobilul sau bunul asigurat
-                      deținut.
+                      Înregistrările video captate de camerele de supraveghere
+                      instalate la sediile operatorilor, înregistrările audio
+                      ale convorbirilor telefonice din call-center, adresa IP
+                      captată la utilizarea website-urilor și aplicațiilor
+                      operatorilor.
                     </p>
                   </div>
                 </div>
               </div>
 
-              {/* Purpose of Data Processing */}
+              {/* 3. Scopurile prelucrării */}
               <div className="bg-blue-50 rounded-lg p-6 mb-8 border-l-4 border-blue-500">
                 <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Scopul în care datele personale sunt utilizate
+                  3. Scopurile prelucrării datelor personale
+                </h2>
+
+                <ul className="list-disc list-inside space-y-2 text-gray-700">
+                  <li>
+                    <strong className="text-gray-900">
+                      (i) „Scop ofertare/emitere contract asigurări”
+                    </strong>{' '}
+                    – cotații, managementul riscului, ofertare, emitere polițe;
+                  </li>
+                  <li>
+                    <strong className="text-gray-900">
+                      (ii) „Scop administrare polițe de asigurare, asistență la
+                      daune și consultanță”
+                    </strong>{' '}
+                    – informare scadențe și expirări, oferte de reînnoire,
+                    asistență la instrumentarea și soluționarea daunelor,
+                    exercitarea dreptului de regres, acțiuni de recuperare a
+                    creanțelor etc.;
+                  </li>
+                  <li>
+                    <strong className="text-gray-900">
+                      (iii) „Scop comunicări comerciale”
+                    </strong>{' '}
+                    – transmiterea de comunicări comerciale cu privire la
+                    ofertele, promoțiile, produsele și serviciile oferite de
+                    către Societate;
+                  </li>
+                  <li>
+                    <strong className="text-gray-900">
+                      (iv) „Asigurarea măsurilor de securitate necesare”
+                    </strong>{' '}
+                    – supraveghere audio-video;
+                  </li>
+                  <li>
+                    <strong className="text-gray-900">
+                      (v) „Îndeplinirea unor obligații legale și cerințe ASF sau
+                      ale altor autorități”
+                    </strong>
+                    .
+                  </li>
+                </ul>
+              </div>
+
+              {/* 4. Temeiul juridic */}
+              <div className="bg-green-50 rounded-lg p-6 mb-8 border-l-4 border-green-500">
+                <h2 className="text-xl font-semibold text-gray-900 mb-4">
+                  4. Temeiul juridic al prelucrării
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  GALMAXAS SRL colectează și prelucrează datele dumneavoastră
-                  personale în următoarele scopuri:
+                  Temeiul juridic al colectării și prelucrării datelor cu
+                  caracter personal îl poate reprezenta, după caz:
                 </p>
 
                 <ul className="list-disc list-inside space-y-2 text-gray-700">
                   <li>
-                    Prestarea serviciilor de intermediere în asigurări (ofertare
-                    și emitere polițe de asigurare)
+                    Contractul de asigurare/polița de asigurare la care persoana
+                    vizată este parte sau cererea expresă a persoanei vizate
+                    pentru a obține o ofertă de asigurare prin intermediul
+                    Societății și/sau emiterea poliței de asigurare de către
+                    Operatori;
+                  </li>
+                  <li>Îndeplinirea obligațiilor legale de către Societate;</li>
+                  <li>
+                    Îndeplinirea intereselor legitime ale Societății și
+                    operatorilor asociați în contextul desfășurării obiectului
+                    de activitate;
                   </li>
                   <li>
-                    Marketing, pentru informarea și acordarea de beneficii de
-                    loialitate
+                    Consimțământul persoanei vizate pentru marketing și/sau
+                    pentru prelucrarea unor date sensibile și/sau profilare.
                   </li>
-                  <li>
-                    Raportări interne sau către alte entități aflate în relații
-                    contractuale
-                  </li>
-                  <li>Efectuarea de analize statistice/actuariale</li>
-                  <li>
-                    Soluționarea potențialelor litigii deferite instanțelor
-                  </li>
-                  <li>
-                    Soluționarea reclamațiilor și a solicitărilor din partea
-                    clienților
-                  </li>
-                  <li>
-                    Identificarea clienților și efectuarea de verificări de
-                    integritate
-                  </li>
-                  <li>
-                    Prevenirea spălării banilor și finanțării actelor de
-                    terorism
-                  </li>
-                  <li>Asigurarea măsurilor de securitate necesare</li>
-                  <li>Recuperarea creantelor</li>
                 </ul>
               </div>
 
-              {/* Data Recipients */}
+              {/* 5. Transferul datelor */}
               <div className="bg-orange-50 rounded-lg p-6 mb-8 border-l-4 border-orange-500">
                 <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Destinatarii datelor personale
+                  5. Transferul datelor cu caracter personal
+                </h2>
+
+                <p className="text-gray-700 leading-relaxed">
+                  Datele cu caracter personal pot fi transferate, în funcție de
+                  tipurile de asigurări pe care le vom intermedia pentru
+                  dumneavoastră, către: autorități de stat, PAID (în cazul
+                  asigurării obligatorii a locuinței), furnizori implicați în
+                  mod direct/indirect în procesul de ofertare, emitere,
+                  administrare a polițelor de asigurare și oferire a asistenței
+                  la daune (societăți de asigurare-reasigurare din România sau
+                  din Uniunea Europeană, precum și alte companii din grupul din
+                  care acestea fac parte, societăți de prestări servicii în
+                  cazul unor eventuale daune, societăți de arhivare, furnizori
+                  de servicii IT și de call-center, firme de curierat, cabinete
+                  de avocatură, unități reparatoare, clinici etc.).
+                </p>
+              </div>
+
+              {/* 6. Durata de stocare */}
+              <div className="bg-purple-50 rounded-lg p-6 mb-8 border-l-4 border-purple-500">
+                <h2 className="text-xl font-semibold text-gray-900 mb-4">
+                  6. Durata de stocare a datelor
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Categoriile de destinatari către care se pot divulga datele
-                  personale colectate:
+                  Datele vor fi stocate/arhivate de către Societate astfel:
                 </p>
 
                 <ul className="list-disc list-inside space-y-2 text-gray-700">
                   <li>
-                    Autoritățile statului (inclusiv autorități fiscale,
-                    autorități de protecție a consumatorilor)
+                    Pentru „Scop ofertare contract asigurări”: pe o perioadă de
+                    90 de zile pentru asigurările generale și 6 luni pentru
+                    asigurările de viață și sănătate, de la data
+                    emiterii/semnării ofertei sau până la retragerea
+                    consimțământului dumneavoastră;
                   </li>
                   <li>
-                    Furnizorii implicați în mod direct/indirect în procesul de
-                    asigurare
+                    Pentru „Scop administrare polițe de asigurare, asistență la
+                    daune și consultanță”: pe perioada de valabilitate a
+                    poliței, plus încă 10 ani de la încetarea ei sau 10 ani de
+                    la deschiderea dosarului de daună.
                   </li>
-                  <li>
-                    Prestatori de servicii de marketing, cercetare de piață
-                  </li>
-                  <li>
-                    Instituții, agenții de stat, guvernamentale sau asociații
-                    din domeniul asigurărilor
-                  </li>
-                  <li>
-                    Intermediarii implicați în administrarea contractelor de
-                    asigurare
-                  </li>
-                  <li>
-                    Instanțele judecătorești sau arbitrale, notari publici,
-                    avocați
-                  </li>
-                  <li>Furnizorilor de servicii de curierat</li>
-                  <li>Furnizorilor de servicii de plată/bancare</li>
                 </ul>
               </div>
 
-              {/* Data Storage */}
-              <div className="bg-blue-50 rounded-lg p-6 mb-8 border-l-4 border-blue-500">
-                <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Stocarea datelor personale
-                </h2>
-
-                <p className="text-gray-700 leading-relaxed mb-4">
-                  Ca regulă generală, vom stoca datele dumneavoastră cu caracter
-                  personal cât timp aveți un cont în platforma webinsurance.ro.
-                  Puteți sa ne solicitați oricând stergerea anumitor informații
-                  sau închiderea contului.
-                </p>
-
-                <p className="text-gray-700 leading-relaxed">
-                  Datele personale vor fi prelucrate cel puțin pe durata de
-                  valabilitate a contractului de asigurare, precum și ulterior,
-                  pe durata necesara executării obligațiilor contractuale.
-                  Datele sunt păstrate pe servere sigure ale furnizorilor noștri
-                  de stocare și arhivare date în sisteme care respectă normele
-                  de securitate prevazute de GDPR.
-                </p>
-              </div>
-
-              {/* User Rights */}
+              {/* 7. Drepturile persoanei vizate */}
               <div className="bg-red-50 rounded-lg p-6 mb-8 border-l-4 border-red-500">
                 <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Drepturile pe care le aveți în ceea ce privește datele
-                  dumneavoastră personale
+                  7. Drepturile persoanei vizate
                 </h2>
 
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  În legatura cu prelucrarea datelor cu caracter personal, în
-                  baza condițiilor specificate în Regulamentul privind protecția
-                  datelor la nivel european 679/2016 va puteți exercita
-                  următoarele drepturi:
+                  Vă informăm că aveți, cumulat, următoarele drepturi cu privire
+                  la date în relația dintre dumneavoastră și „Operatori”:
                 </p>
 
-                <div className="space-y-3">
-                  <div>
-                    <strong className="text-gray-900">
-                      1. Dreptul de acces la datele cu caracter personal
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Vă permite sa obțineți din partea noastră o confirmare a
-                      faptului că webinsurance.ro prelucrează sau nu date
-                      personale care vă privesc.
-                    </p>
-                  </div>
-
-                  <div>
-                    <strong className="text-gray-900">
-                      2. Dreptul la rectificare
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Presupune dreptul de a solicita rectificarea sau
-                      actualizarea datelor cu caracter personal inexacte sau
-                      incomplete.
-                    </p>
-                  </div>
-
-                  <div>
-                    <strong className="text-gray-900">
-                      3. Dreptul la stergerea datelor sau &ldquo;dreptul de a fi
-                      uitat&rdquo;
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Presupune dreptul de a solicita stergerea datelor cu
-                      caracter personal care vă privesc, în anumite
-                      circumstanțe.
-                    </p>
-                  </div>
-
-                  <div>
-                    <strong className="text-gray-900">
-                      4. Dreptul de a va retrage consițământul
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Consimțământul poate fi retras prin notifcare în orice
-                      moment atunci când prelucrarea datelor a fost efectuată pe
-                      baza consimțământului dumneavoastră.
-                    </p>
-                  </div>
-
-                  <div>
-                    <strong className="text-gray-900">
-                      5. Dreptul la restrictionarea prelucrării
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Presupune dreptul de a solicita și de a obține
-                      restricționarea prelucrării datelor cu caracter personal.
-                    </p>
-                  </div>
-
-                  <div>
-                    <strong className="text-gray-900">
-                      6. Dreptul la portabilitatea datelor
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Presupune dreptul de a primi datele cu caracter personal
-                      care vă privesc și pe care ni le-ați furnizat.
-                    </p>
-                  </div>
-
-                  <div>
-                    <strong className="text-gray-900">
-                      7. Dreptul la opoziție
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Presupune ca în orice moment aveți dreptul de a vă opune
-                      prelucrării datelor cu caracter personal.
-                    </p>
-                  </div>
-
-                  <div>
-                    <strong className="text-gray-900">
-                      8. Dreptul de a depune o plângere
-                    </strong>
-                    <p className="text-gray-700 mt-1">
-                      Puteți depune o plângere la noi în scris, inclusiv pe
-                      email, la adresa{' '}
-                      <a
-                        href="mailto:contact@webinsurance.ro"
-                        className="text-primary-600"
-                      >
-                        contact@webinsurance.ro
-                      </a>{' '}
-                      sau la Autoritatea Națională de Supraveghere a Prelucrării
-                      Datelor cu Caracter Personal.
-                    </p>
-                  </div>
-                </div>
+                <ul className="list-disc list-inside space-y-2 text-gray-700">
+                  <li>dreptul de acces;</li>
+                  <li>dreptul la rectificare;</li>
+                  <li>
+                    dreptul la ștergerea datelor („dreptul de a fi uitat”);
+                  </li>
+                  <li>dreptul de a retrage consimțământul;</li>
+                  <li>dreptul la portabilitatea datelor;</li>
+                  <li>dreptul la restricționarea prelucrării;</li>
+                  <li>dreptul de a vă opune prelucrării;</li>
+                  <li>
+                    dreptul de a nu face obiectul unei decizii bazate exclusiv
+                    pe prelucrarea automată a datelor dumneavoastră, inclusiv
+                    crearea de profiluri care produc efecte juridice sau care vă
+                    afectează semnificativ;
+                  </li>
+                  <li>
+                    dreptul de a depune o plângere la Societate, la operatorii
+                    asociați sau la ANSPDCP;
+                  </li>
+                  <li>dreptul de a vă adresa în justiție.</li>
+                </ul>
               </div>
 
-              {/* Contact Information */}
+              {/* 8. Transmiterea datelor altor persoane */}
+              <div className="bg-yellow-50 rounded-lg p-6 mb-8 border-l-4 border-yellow-500">
+                <h2 className="text-xl font-semibold text-gray-900 mb-4">
+                  8. Transmiterea datelor altor persoane
+                </h2>
+
+                <p className="text-gray-700 leading-relaxed">
+                  <strong className="text-gray-900">Important:</strong> În cazul
+                  în care, în vederea încheierii unui contract de asigurare prin
+                  Inter Broker de Asigurare SRL, ne transmiteți și datele cu
+                  caracter personal ale altei persoane, aveți obligația de a
+                  comunica prezenta informare persoanei respective și de a
+                  obține acordul acesteia în cazurile aplicabile, în termen de
+                  maximum 1 lună de la data furnizării datelor cu caracter
+                  personal. În cazul în care datele cu caracter personal
+                  comunicate sunt ale unui minor, părintele sau tutorele va fi
+                  cel informat.
+                </p>
+              </div>
+
+              {/* 9. Modalități de exercitare a drepturilor */}
               <div className="bg-gray-50 rounded-lg p-6 mb-8">
                 <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Ne puteți contacta:
+                  9. Modalități de exercitare a drepturilor și date de contact
                 </h2>
+
+                <p className="text-gray-700 leading-relaxed mb-4">
+                  Pentru exercitarea drepturilor enumerate mai sus și pentru
+                  detalii suplimentare, puteți contacta Societatea prin
+                  intermediul următoarelor modalități:
+                </p>
 
                 <ul className="list-disc list-inside space-y-2 text-gray-700">
                   <li>
-                    Prin e-mail la adresa:{' '}
-                    <strong>contact@webinsurance.ro</strong>
+                    Depunerea unei cereri scrise, datate și semnate, în orice
+                    sediu sau punct de lucru;
                   </li>
                   <li>
-                    Personal sau printr-o cerere transmisă la adresa{' '}
-                    <strong> Str. Sub Cetate, nr. 15A, Floresti, Cluj</strong>
+                    Completarea unei cereri online, accesând{' '}
+                    <a
+                      href="https://www.euteasigur.ro"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-primary-600"
+                    >
+                      www.euteasigur.ro
+                    </a>
+                    , secțiunea „Prelucrarea datelor cu caracter personal”,
+                    subsecțiunea „Cereri”;
                   </li>
                   <li>
-                    Telefonic la numărul: <strong>0724906906</strong>
+                    Prin e-mail, la adresa{' '}
+                    <a
+                      href="mailto:dpo@euteasigur.ro"
+                      className="text-primary-600"
+                    >
+                      dpo@euteasigur.ro
+                    </a>
+                    ;
+                  </li>
+                  <li>
+                    Prin poștă, la adresa poștală de la sediul societății
+                    menționată mai sus.
                   </li>
                 </ul>
               </div>
 
-              {/* Important Notes */}
-              <div className="bg-yellow-50 rounded-lg p-6 mb-8 border-l-4 border-yellow-500">
-                <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Informații importante
-                </h2>
-
-                <p className="text-gray-700 leading-relaxed mb-4">
-                  <strong>Important:</strong> În cazul în care în vederea
-                  încheierii unui contract de asigurare ne transmiteți și datele
-                  cu caracter personal ale altei persoane, aveți obligația
-                  legală de a avea consimțământul persoanei respective. De
-                  asemenea, aveți obligația de a comunica prezenta informare
-                  persoanei respective în termen de maxim 1 lună de la data
-                  furnizării datelor cu caracter personal.
-                </p>
-
-                <p className="text-gray-700 leading-relaxed">
-                  <strong>
-                    *În cazul în care datele cu caracter personal sunt ale unui
-                    minor, părintele sau tutorele semnează Informarea.
-                  </strong>
-                </p>
-              </div>
-
-              {/* Policy Updates */}
-              <div className="bg-blue-50 rounded-lg p-6 mb-8 border-l-4 border-blue-500">
-                <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                  Actualizarea prezentei Politici de prelucrare a datelor cu
-                  caracter personal
-                </h2>
-
-                <p className="text-gray-700 leading-relaxed mb-4">
-                  Prezenta Notificare privind prelucrarea datelor cu caracter
-                  personal se supune unor revizuiri periodice. Pentru a fi
-                  informat cu privire la eventuale modificări importante care
-                  pot avea un impact asupra prelucrării datelor dumneavoastră cu
-                  caracter personal, va rugăm să consultați periodic pagina web
-                  webinsurance.ro
-                </p>
-
-                <p className="text-gray-700 leading-relaxed mb-4">
-                  Cea mai recentă actualizare a prezentei Notificări privind
-                  prelucrarea datelor cu caracter personal s-a efectuat la data
-                  de <strong>26.09.2024</strong>.
-                </p>
-
+              {/* Final Note */}
+              <div className="bg-blue-50 rounded-lg p-6 border-l-4 border-blue-500">
                 <p className="text-gray-700 leading-relaxed font-medium">
                   Navigarea pe site-ul nostru este posibilă doar cu acceptarea
-                  &ldquo;Politicii de confidențialitate si prelucrare a datelor
+                  &ldquo;Politicii de confidențialitate și prelucrare a datelor
                   cu caracter personal&rdquo;, &ldquo;Politicii de
                   cookies&rdquo; și a &ldquo;Termenilor și condițiilor&rdquo;.
                 </p>
